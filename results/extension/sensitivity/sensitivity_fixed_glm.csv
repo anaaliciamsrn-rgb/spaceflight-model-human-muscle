@@ -1,0 +1,19 @@
+component,coef,std_err,z,p_value,odds_ratio,or_ci_low,or_ci_high,significant,n_case,n_control,dataset_id,comparison,model,genes_shared,analysis
+PC3,-0.001992,0.000812,-2.453014,0.014166,0.99801,0.996423,0.9996,True,20,20,GSE226151,sarcopenia vs healthy aged,PC3+PC4+PC6,11996.0,C1 z-score over the whole GEO series (all groups)
+PC4,0.000147,0.001065,0.138333,0.889977,1.000147,0.998062,1.002237,False,20,20,GSE226151,sarcopenia vs healthy aged,PC3+PC4+PC6,11996.0,C1 z-score over the whole GEO series (all groups)
+PC6,0.001541,0.000934,1.65074,0.098792,1.001543,0.999711,1.003377,False,20,20,GSE226151,sarcopenia vs healthy aged,PC3+PC4+PC6,11996.0,C1 z-score over the whole GEO series (all groups)
+PC3,0.000945,0.000833,1.134409,0.256623,1.000945,0.999313,1.00258,False,24,29,GSE167186,Sarcopenia vs Old Healthy,PC3+PC4+PC6,8593.0,C1 z-score over the whole GEO series (all groups)
+PC4,0.001749,0.001215,1.439092,0.150124,1.00175,0.999367,1.004139,False,24,29,GSE167186,Sarcopenia vs Old Healthy,PC3+PC4+PC6,8593.0,C1 z-score over the whole GEO series (all groups)
+PC6,-0.001495,0.001289,-1.160616,0.245798,0.998506,0.995987,1.00103,False,24,29,GSE167186,Sarcopenia vs Old Healthy,PC3+PC4+PC6,8593.0,C1 z-score over the whole GEO series (all groups)
+PC3,1.498274,1.026767,1.459214,0.144506,4.473958,0.598007,33.471708,False,13,42,original_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC4,0.79043,0.596673,1.32473,0.185261,2.204345,0.684527,7.098532,False,13,42,original_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC6,-1.331375,0.858541,-1.550742,0.120964,0.264114,0.049091,1.420962,False,13,42,original_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC3,-0.392787,0.30669,-1.280731,0.200288,0.675172,0.370135,1.2316,False,57,91,extended_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC4,0.219203,0.22189,0.98789,0.323207,1.245084,0.805982,1.92341,False,57,91,extended_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC6,0.250085,0.305524,0.818546,0.413046,1.284135,0.705583,2.337078,False,57,91,extended_validation_pooled,,,,C2 per-cohort standardised scores + cohort fixed effects
+PC3,-0.001825,0.000817,-2.234628,0.025442,0.998176,0.99658,0.999776,True,20,20,GSE226151,,,,C3 adjusted for age and sex
+PC4,-0.000292,0.001045,-0.279491,0.779868,0.999708,0.997663,1.001757,False,20,20,GSE226151,,,,C3 adjusted for age and sex
+PC6,0.00159,0.000956,1.663547,0.096203,1.001592,0.999717,1.00347,False,20,20,GSE226151,,,,C3 adjusted for age and sex
+PC3,0.000836,0.000873,0.957325,0.338403,1.000837,0.999125,1.002551,False,24,29,GSE167186,,,,C3 adjusted for age (sex not recorded)
+PC4,0.001363,0.001263,1.079354,0.28043,1.001364,0.998888,1.003846,False,24,29,GSE167186,,,,C3 adjusted for age (sex not recorded)
+PC6,-0.001229,0.001342,-0.915751,0.359797,0.998772,0.996147,1.001403,False,24,29,GSE167186,,,,C3 adjusted for age (sex not recorded)

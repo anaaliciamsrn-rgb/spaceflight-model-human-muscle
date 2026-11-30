@@ -1,0 +1,8 @@
+component,nonzero_in_repeats,n_repeats,dataset_id,selected
+PC1,10,20,all_cohorts_pooled,True
+PC2,10,20,all_cohorts_pooled,True
+PC3,10,20,all_cohorts_pooled,True
+PC4,10,20,all_cohorts_pooled,True
+PC5,10,20,all_cohorts_pooled,True
+PC6,10,20,all_cohorts_pooled,True
+PC7,10,20,all_cohorts_pooled,True

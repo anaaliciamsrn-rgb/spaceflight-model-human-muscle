@@ -1,0 +1,3 @@
+dataset_id,role,original_paper_dataset,comparison,n_case,n_control,age_mean_case,age_mean_control,female_fraction,genes_shared_with_q_mouse
+GSE226151,extension,False,sarcopenia vs healthy aged,20,20,71.55,67.65,0.5,11913
+GSE167186,extension,False,Sarcopenia vs Old Healthy,24,29,76.870833,72.37931,,8458

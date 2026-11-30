@@ -1,0 +1,4 @@
+component,coef,std_err,z,p_value,odds_ratio,or_ci_low,or_ci_high,significant,n_case,n_control,dataset_id,comparison,model,genes_shared,p_value_fdr_bh
+PC3,-7.1e-05,0.000319,-0.223462,0.823176,0.999929,0.999303,1.000555,False,57,91,extended_validation_pooled,"pooled: GSE111006 (yes vs no), GSE111010 (yes vs no), GSE226151 (sarcopenia vs healthy aged), GSE167186 (Sarcopenia vs Old Healthy)",PC3+PC4+PC6,8458,0.959545
+PC4,0.000506,0.000466,1.085359,0.277763,1.000506,0.999592,1.001421,False,57,91,extended_validation_pooled,"pooled: GSE111006 (yes vs no), GSE111010 (yes vs no), GSE226151 (sarcopenia vs healthy aged), GSE167186 (Sarcopenia vs Old Healthy)",PC3+PC4+PC6,8458,0.833288
+PC6,2.3e-05,0.00046,0.050724,0.959545,1.000023,0.999122,1.000925,False,57,91,extended_validation_pooled,"pooled: GSE111006 (yes vs no), GSE111010 (yes vs no), GSE226151 (sarcopenia vs healthy aged), GSE167186 (Sarcopenia vs Old Healthy)",PC3+PC4+PC6,8458,0.959545

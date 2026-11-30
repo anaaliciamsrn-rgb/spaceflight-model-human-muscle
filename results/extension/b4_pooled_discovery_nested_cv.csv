@@ -1,0 +1,2 @@
+dataset_id,auc_nested,auc_naive,optimism,n_outer_folds_scored,n_case,n_control,selection_stability_PC1,selection_stability_PC2,selection_stability_PC3,selection_stability_PC4,selection_stability_PC5,selection_stability_PC6,selection_stability_PC7
+all_cohorts_pooled,0.595692,0.651574,0.055882,20,77,111,0.65,0.75,0.55,0.75,0.5,0.75,0.55

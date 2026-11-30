@@ -1,0 +1,2 @@
+train,test,components,auc,auc_ci_low,auc_ci_high,auc_p_mannwhitney,n_case,n_control
+GSE111016,extended_validation_pooled,PC3+PC4+PC6,0.551957,0.454208,0.642573,0.28916,57,91

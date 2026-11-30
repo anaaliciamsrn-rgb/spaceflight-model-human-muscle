@@ -1,0 +1,3 @@
+dataset_id,auc_nested,auc_naive,optimism,n_outer_folds_scored,n_case,n_control,selection_stability_PC1,selection_stability_PC2,selection_stability_PC3,selection_stability_PC4,selection_stability_PC5,selection_stability_PC6,selection_stability_PC7
+GSE226151,0.821875,0.93,0.108125,20,20,20,0.95,1.0,1.0,0.9,0.85,0.8,0.95
+GSE167186,0.54225,0.688218,0.145968,20,24,29,0.25,0.75,0.25,0.25,0.65,0.1,0.5

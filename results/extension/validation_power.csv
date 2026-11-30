@@ -1,0 +1,4 @@
+component,discovery_hedges_g,power_original_validation,power_extended_validation,n_case_original,n_control_original,n_case_extended,n_control_extended
+PC3,-0.184912,0.088262,0.192633,13,42,57,91
+PC4,0.653772,0.524957,0.970274,13,42,57,91
+PC6,-0.562527,0.41316,0.911212,13,42,57,91

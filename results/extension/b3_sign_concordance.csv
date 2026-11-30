@@ -1,0 +1,13 @@
+dataset_id,component,discovery_sign,cohort_sign,concordant,cohort_p_value,n_case,n_control
+GSE111006,PC3,+,+,True,0.194388,4,28
+GSE111006,PC4,+,+,True,0.172666,4,28
+GSE111006,PC6,-,-,True,0.370504,4,28
+GSE111010,PC3,+,+,True,0.420733,9,14
+GSE111010,PC4,+,+,True,0.51937,9,14
+GSE111010,PC6,-,-,True,0.265056,9,14
+GSE226151,PC3,+,-,False,0.016919,20,20
+GSE226151,PC4,+,-,False,0.903124,20,20
+GSE226151,PC6,-,+,False,0.099128,20,20
+GSE167186,PC3,+,+,True,0.269323,24,29
+GSE167186,PC4,+,+,True,0.158444,24,29
+GSE167186,PC6,-,-,True,0.26047,24,29
