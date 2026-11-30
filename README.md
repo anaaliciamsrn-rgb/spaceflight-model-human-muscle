@@ -71,6 +71,44 @@ The as-run scripts are kept unchanged, so their hashes match. The script used to
 `scripts/preregistered/translator_arena.py`, differs from the as-run version only by added docstrings. Part 3 was
 planned after the category medians were known, so it is reported as exploratory.
 
-## License and citation
+## How to cite
 
-MIT license. See `CITATION.cff` for how to cite this repository.
+If you use this code or these results, please cite the manuscript and this repository:
+
+> Nunes, A. A. M. S. R. & Patacchiola, M. What does a spaceflight-derived machine learning model detect in human
+> muscle? *American Journal of Undergraduate Research* (submitted). Code and results:
+> https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle
+
+```bibtex
+@misc{nunes2026spaceflight,
+  author = {Nunes, Ana Al{\'i}cia Medina Santos da Rocha and Patacchiola, Massimiliano},
+  title  = {What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle? Code and results},
+  year   = {2026},
+  note   = {Manuscript submitted to the American Journal of Undergraduate Research},
+  url    = {https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle}
+}
+```
+
+Please also cite the original study that this work re-analyses:
+
+> Ball, B. K., Khan, H. F., Park, J. H., Jayant, K., Chan, D. D. & Brubaker, D. K. Integrated cross-species
+> translation and biophysical multi-scale modeling links molecular signatures and locomotory phenotypes in
+> spaceflight-induced sarcopenia. *npj Microgravity* **12**, 13 (2026). https://doi.org/10.1038/s41526-025-00557-x
+
+```bibtex
+@article{ball2026integrated,
+  author  = {Ball, Brendan K. and Khan, Hammad F. and Park, Jee Hyun and Jayant, Krishna and Chan, Deva D. and Brubaker, Douglas K.},
+  title   = {Integrated cross-species translation and biophysical multi-scale modeling links molecular signatures and locomotory phenotypes in spaceflight-induced sarcopenia},
+  journal = {npj Microgravity},
+  year    = {2026},
+  volume  = {12},
+  pages   = {13},
+  doi     = {10.1038/s41526-025-00557-x}
+}
+```
+
+GitHub also reads `CITATION.cff` and shows a "Cite this repository" button on the repository page.
+
+## License
+
+MIT license.

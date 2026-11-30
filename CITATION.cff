@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this project, please cite it."
+message: "If you use this code or these results, please cite them as below, and also cite the original study listed under references."
 title: "What does a spaceflight-derived machine learning model detect in human muscle? Code and results"
 version: "1.0.0"
+date-released: "2026-11-30"
 license: MIT
 repository-code: "https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle"
 authors:
   - family-names: "Nunes"
-    given-names: "Ana Alicia"
+    given-names: "Ana Alícia Medina Santos da Rocha"
   - family-names: "Patacchiola"
     given-names: "Massimiliano"
 references:
@@ -27,6 +28,6 @@ references:
         given-names: "Douglas K."
     journal: "npj Microgravity"
     volume: 12
-    issue: 13
+    start: 13
     year: 2026
     doi: "10.1038/s41526-025-00557-x"
