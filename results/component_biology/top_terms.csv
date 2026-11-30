@@ -1,0 +1,54 @@
+component,library,side,term,NES,FDR,n_significant_terms
+PC3,Hallmark,positive,Oxidative Phosphorylation,3.0682322663590047,0.0,29
+PC3,Hallmark,positive,Adipogenesis,2.589860907736575,0.0,29
+PC3,Hallmark,positive,Fatty Acid Metabolism,2.1791077222812816,0.0,29
+PC3,Hallmark,positive,Myc Targets V1,1.9847637659399089,0.0005324273616956,29
+PC3,Hallmark,positive,Unfolded Protein Response,1.824631912510989,0.0010648547233913,29
+PC3,Hallmark,negative,Inflammatory Response,-2.1933596479818385,0.0,29
+PC3,Hallmark,negative,Epithelial Mesenchymal Transition,-2.1298545895698955,0.0,29
+PC3,Hallmark,negative,Allograft Rejection,-1.9684761688135264,0.0,29
+PC3,Hallmark,negative,Apical Junction,-1.900546503931198,0.0011971993791076,29
+PC3,Hallmark,negative,Coagulation,-1.8117159116621555,0.0022986228078866,29
+PC3,KEGG,positive,Oxidative phosphorylation,2.7835057109548864,0.0,62
+PC3,KEGG,positive,"Valine, leucine and isoleucine degradation",2.6351552361195667,0.0,62
+PC3,KEGG,positive,Propanoate metabolism,2.4695911300879616,0.0,62
+PC3,KEGG,positive,Thermogenesis,2.383929300548655,0.0,62
+PC3,KEGG,positive,Ribosome,2.3825217218611754,0.0,62
+PC3,KEGG,negative,Staphylococcus aureus infection,-2.281030710869788,0.0,62
+PC3,KEGG,negative,Neuroactive ligand-receptor interaction,-2.278659237803231,0.0,62
+PC3,KEGG,negative,Nicotine addiction,-2.2542193008122835,0.0,62
+PC3,KEGG,negative,Complement and coagulation cascades,-2.1587473882362014,0.0,62
+PC3,KEGG,negative,Viral protein interaction with cytokine and cytokine receptor,-2.1153417746220224,0.0008534412599256,62
+PC4,Hallmark,positive,Coagulation,2.4312263187883696,0.0,16
+PC4,Hallmark,positive,Epithelial Mesenchymal Transition,2.388356415510039,0.0,16
+PC4,Hallmark,positive,IL-2/STAT5 Signaling,1.85572957420541,0.0025324752711238,16
+PC4,Hallmark,positive,TGF-beta Signaling,1.8047122247338967,0.0045584554880228,16
+PC4,Hallmark,positive,Inflammatory Response,1.7886275744742282,0.004254558455488,16
+PC4,Hallmark,negative,Oxidative Phosphorylation,-2.9668215503036093,0.0,16
+PC4,KEGG,positive,Osteoclast differentiation,2.224725582188404,0.0015417375312841,69
+PC4,KEGG,positive,Proteoglycans in cancer,2.1906073375497552,0.0015417375312841,69
+PC4,KEGG,positive,Phagosome,2.0515930737516155,0.0051391251042804,69
+PC4,KEGG,positive,Th17 cell differentiation,2.0286326409154243,0.0065523845079575,69
+PC4,KEGG,positive,Leishmaniasis,2.0238645431940494,0.005241907606366,69
+PC4,KEGG,negative,Oxidative phosphorylation,-2.5068530530722586,0.0,69
+PC4,KEGG,negative,Arginine biosynthesis,-2.0891139290230547,0.001611969909895,69
+PC4,KEGG,negative,Citrate cycle (TCA cycle),-2.0622656872705867,0.0017910776776611,69
+PC4,KEGG,negative,Diabetic cardiomyopathy,-2.010582197576379,0.0026866165164916,69
+PC4,KEGG,negative,Phototransduction,-1.996870240579902,0.0024716871951723,69
+PC6,Hallmark,positive,IL-6/JAK/STAT3 Signaling,1.7589478198220565,0.0217582759156607,10
+PC6,Hallmark,positive,TGF-beta Signaling,1.6310560820539084,0.0391648966481894,10
+PC6,Hallmark,positive,Interferon Gamma Response,1.5932866408550654,0.0396484138907596,10
+PC6,Hallmark,positive,Oxidative Phosphorylation,1.5892204494936832,0.0308242242138527,10
+PC6,Hallmark,positive,Mitotic Spindle,1.5724734832012817,0.0287209242086722,10
+PC6,Hallmark,negative,Pancreas Beta Cells,-1.731389179443717,0.0207837899469003,10
+PC6,Hallmark,negative,KRAS Signaling Dn,-1.7185462055480232,0.0114669185913932,10
+PC6,Hallmark,negative,Bile Acid Metabolism,-1.6115994938447151,0.0231727313201072,10
+PC6,Hallmark,negative,Xenobiotic Metabolism,-1.5781709625142817,0.0236505195947486,10
+PC6,Hallmark,negative,Epithelial Mesenchymal Transition,-1.5399378241403248,0.0299573248200149,10
+PC6,KEGG,positive,Bacterial invasion of epithelial cells,2.032812104206024,0.015426946851729,11
+PC6,KEGG,positive,Leukocyte transendothelial migration,2.004298708154618,0.0126220474241419,11
+PC6,KEGG,negative,Nicotine addiction,-2.076810496805753,0.0014223116941373,11
+PC6,KEGG,negative,Butanoate metabolism,-1.951530206414284,0.011734071476633,11
+PC6,KEGG,negative,Neuroactive ligand-receptor interaction,-1.946668568250821,0.0078227143177553,11
+PC6,KEGG,negative,Glycerolipid metabolism,-1.9075457979132604,0.009600603935427,11
+PC6,KEGG,negative,Synthesis and degradation of ketone bodies,-1.861588228131284,0.0142231169413734,11
