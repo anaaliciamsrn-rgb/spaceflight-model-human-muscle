@@ -1,0 +1,3 @@
+# Plans, as-run scripts and hash files are kept byte for byte, so their SHA-256 hashes can be checked.
+docs/** -text
+results/preregistered/translator_arena/run_info.txt -text

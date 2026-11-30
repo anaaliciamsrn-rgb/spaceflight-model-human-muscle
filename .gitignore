@@ -1,0 +1,42 @@
+# ---- Data: never committed (size and licensing); re-created by scripts/download_data.py ----
+data/raw/
+data/processed/
+data/processed_before_exclusion/
+data/legacy_synthetic/
+!data/README.md
+
+# ---- Generated results: re-created by scripts/run_full_analysis.py ----
+# The small CSV tables and figures of Experiments A and B are committed so a
+# reader can inspect them without running anything; exploratory outputs are not.
+results/exploratory/
+*_run_log.txt
+osdr_download_log.txt
+
+# ---- Secrets ----
+.env
+*.key
+credentials.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# ---- Tooling caches ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+

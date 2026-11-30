@@ -1,0 +1,343 @@
+# Dataset registry -- the single source of truth for every dataset used in
+# this repository. The pipeline (src/transcomp_r/data/registry.py) reads
+# this file; no script hard-codes accessions, file names or group labels.
+#
+# Every value below was checked against the public record (GEO series
+# matrix, OSDR file listing, or the authors' GitHub repository) or against
+# the downloaded files on 2026-10-05. Where the public record does not state
+# something, the field says so explicitly instead of guessing.
+#
+# Field glossary
+#   dataset_id              short identifier used in code and result files
+#   accession               public accession number
+#   source                  repository that hosts the data
+#   species / tissue        as stated in the public record
+#   condition               biological contrast of the study
+#   experimental_group      label of the "case" group as written in the record
+#   control_group           label of the reference group as written in the record
+#   sample_count            samples in the downloaded matrix (all groups)
+#   data_type / platform    assay and instrument as stated in the record
+#   reference               publication or record that describes the data
+#   original_paper_dataset  true if used by Ball et al. (2026)
+#   role                    mouse_reference | discovery | validation |
+#                           extension | exploratory
+#   experiment              A = replication, B = extension, exploratory
+#   loader                  name of the loading function (see data/human.py)
+#   files                   local paths, relative to data/raw/
+#   downloads               public URLs fetched by scripts/download_data.py
+#   notes                   caveats that affect interpretation
+
+published_artifacts:
+  q_mouse:
+    description: >-
+      Published mouse gene loadings (Q_mouse, 12,484 human ortholog symbols x
+      PC1..PC7) from the authors' PCA of OSD-103. Experiments A and B both
+      project human data onto this fixed matrix.
+    file: Q_mouse.csv
+    url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/SupplementaryData/Q_mouse.csv
+  gene_annotation:
+    description: >-
+      NCBI GeneID -> gene symbol table distributed with the authors' code;
+      slimmed to two columns (GeneID, Symbol) on download.
+    file: GeneAnnotation_slim.csv
+    url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/TranslationalModelingCode/GeneAnnotation.csv
+  mgi_homology:
+    description: MGI mouse-human homology classes (one-to-one orthologs).
+    file: ortholog/HOM_MouseHumanSequence.rpt
+    url: https://www.informatics.jax.org/downloads/reports/HOM_MouseHumanSequence.rpt
+  mgi_gene_models:
+    description: MGI Ensembl mouse gene ID -> MGI symbol.
+    file: ortholog/MGI_Gene_Model_Coord.rpt
+    url: https://www.informatics.jax.org/downloads/reports/MGI_Gene_Model_Coord.rpt
+
+datasets:
+
+  # ------------------------------------------------------------------
+  # ORIGINAL PAPER DATASETS (Experiment A, reused unchanged in B)
+  # ------------------------------------------------------------------
+  - dataset_id: OSD-103
+    accession: OSD-103 (GLDS-103)
+    source: NASA Open Science Data Repository (OSDR)
+    species: Mus musculus (C57BL/6J)
+    tissue: quadriceps
+    condition: spaceflight (Rodent Research-1 mission)
+    experimental_group: Flight (FLT)
+    control_group: Ground Control (GC)
+    sample_count: 12
+    data_type: bulk RNA-seq, unnormalized gene counts (Ensembl mouse gene IDs)
+    platform: not stated in the counts file; see the OSDR record
+    reference: Ball et al. 2026, npj Microgravity 12:13 (doi:10.1038/s41526-025-00557-x)
+    original_paper_dataset: true
+    role: mouse_reference
+    experiment: [A, B]
+    loader: osd103
+    files:
+      counts: GLDS-103_rna_seq_Unnormalized_Counts.csv
+    downloads:
+      - url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/TranslationalModelingCode/GLDS-103_rna_seq_Unnormalized_Counts.csv
+        path: GLDS-103_rna_seq_Unnormalized_Counts.csv
+    notes: >-
+      6 Flight + 6 Ground Control. The published Q_mouse was derived from this
+      dataset; the re-derivation check in Experiment A recomputes it from these
+      counts.
+
+  - dataset_id: GSE111016
+    accession: GSE111016
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: vastus lateralis muscle
+    condition: sarcopenia vs non-sarcopenic older adults (Singapore Sarcopenia Study)
+    experimental_group: "Sarcopenia status: yes"
+    control_group: "Sarcopenia status: no"
+    sample_count: 40
+    data_type: bulk RNA-seq; NCBI-generated raw counts (GRCh38.p13, Entrez GeneID)
+    platform: GPL16791 (Illumina HiSeq 2500)
+    reference: Migliavacca et al. 2019, Nat Commun (PMID 31862890)
+    original_paper_dataset: true
+    role: discovery
+    experiment: [A, B]
+    loader: ncbi_entrez_counts
+    files:
+      counts: GSE111016_raw_counts_GRCh38.p13_NCBI.tsv.gz
+      subjects: GSE111016_SubjectID.csv
+    ncbi_counts_filename: GSE111016_raw_counts_GRCh38.p13_NCBI.tsv.gz
+    downloads:
+      - url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/TranslationalModelingCode/GSE111016_SubjectID.csv
+        path: GSE111016_SubjectID.csv
+    notes: >-
+      20 sarcopenia / 20 controls. The cohort where the paper selected its
+      components (discovery cohort).
+
+  - dataset_id: GSE111006
+    accession: GSE111006
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: vastus lateralis muscle
+    condition: sarcopenia vs non-sarcopenic older adults (Hertfordshire Sarcopenia Study)
+    experimental_group: "Sarcopenia status: yes"
+    control_group: "Sarcopenia status: no"
+    sample_count: 40
+    data_type: bulk RNA-seq; NCBI-generated raw counts (GRCh38.p13, Entrez GeneID)
+    platform: GPL16791 (Illumina HiSeq 2500)
+    reference: Migliavacca et al. 2019, Nat Commun (PMID 31862890)
+    original_paper_dataset: true
+    role: validation
+    experiment: [A, B]
+    loader: ncbi_entrez_counts
+    files:
+      counts: GSE111006_raw_counts_GRCh38.p13_NCBI.tsv.gz
+      subjects: GSE111006_SubjectID.csv
+    ncbi_counts_filename: GSE111006_raw_counts_GRCh38.p13_NCBI.tsv.gz
+    downloads:
+      - url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/TranslationalModelingCode/GSE111006_SubjectID.csv
+        path: GSE111006_SubjectID.csv
+    notes: >-
+      4 sarcopenia / 36 controls in the record. Following the authors' code,
+      controls with exactly one of the two criteria (low muscle mass only, or
+      low strength/performance only) are excluded -> 4 SA / 28 C analysed.
+
+  - dataset_id: GSE111010
+    accession: GSE111010
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: vastus lateralis muscle
+    condition: sarcopenia vs non-sarcopenic older adults (Jamaica Sarcopenia Study)
+    experimental_group: "Sarcopenia status: yes"
+    control_group: "Sarcopenia status: no"
+    sample_count: 39
+    data_type: bulk RNA-seq; NCBI-generated raw counts (GRCh38.p13, Entrez GeneID)
+    platform: GPL16791 (Illumina HiSeq 2500)
+    reference: Migliavacca et al. 2019, Nat Commun (PMID 31862890)
+    original_paper_dataset: true
+    role: validation
+    experiment: [A, B]
+    loader: ncbi_entrez_counts
+    files:
+      counts: GSE111010_raw_counts_GRCh38.p13_NCBI.tsv.gz
+      subjects: GSE111010_SubjectID.csv
+    ncbi_counts_filename: GSE111010_raw_counts_GRCh38.p13_NCBI.tsv.gz
+    downloads:
+      - url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/TranslationalModelingCode/GSE111010_SubjectID.csv
+        path: GSE111010_SubjectID.csv
+    notes: >-
+      9 sarcopenia / 30 controls in the record; after the authors' partial-
+      criteria exclusion -> 9 SA / 14 C analysed.
+
+  # ------------------------------------------------------------------
+  # NEW DATASETS (Experiment B only) -- not used by Ball et al. (2026)
+  # ------------------------------------------------------------------
+  - dataset_id: GSE226151
+    accession: GSE226151
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: skeletal muscle (specific muscle not stated in the GEO record)
+    condition: sarcopenia vs healthy aged (plus a pre-sarcopenia group)
+    experimental_group: "disease state: sarcopenia"
+    control_group: "disease state: healthy aged"
+    secondary_groups: ["disease state: pre-sarcopenia"]
+    sample_count: 60
+    data_type: bulk RNA-seq; author-supplied integer read counts indexed by gene symbol
+    platform: GPL16791 (Illumina HiSeq 2500)
+    reference: >-
+      GEO series GSE226151, "Muti-Omics Integrated Analysis Reveals Altered
+      metabolism in Sarcopenia" (submitter: Tao Li, Sichuan University West
+      China Hospital). Associated publication: Zuo et al. 2025, Nature Aging
+      5:419-436, doi:10.1038/s43587-024-00797-8; accession confirmed in the
+      publication data-availability statement.
+    original_paper_dataset: false
+    role: extension
+    experiment: [B]
+    loader: gse226151
+    files:
+      counts: new_cohorts/GSE226151_SKELETAL_MUSCLE_READ_COUNT.txt.gz
+      series_matrix: new_cohorts/GSE226151_series_matrix.txt.gz
+    downloads:
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226151/suppl/GSE226151_SKELETAL_MUSCLE_READ_COUNT.txt.gz
+        path: new_cohorts/GSE226151_SKELETAL_MUSCLE_READ_COUNT.txt.gz
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE226nnn/GSE226151/matrix/GSE226151_series_matrix.txt.gz
+        path: new_cohorts/GSE226151_series_matrix.txt.gz
+    notes: >-
+      20 sarcopenia / 20 pre-sarcopenia / 20 healthy aged; 10 female + 10 male
+      per group. Count-matrix columns (HA_1, PS_1, S_1, ...) are matched to GEO
+      sample titles ("Skeletal muscle, HA 01", ...). The GEO processing text
+      mentions mapping to "GrCM38/mm10" and RPKM values, but the supplementary
+      file contains integer counts indexed by human gene symbols (19,350
+      genes, ~14 M reads per sample); we treat it as raw counts and record the
+      metadata inconsistency here. Participant ancestry is not stated. Mean
+      age is higher in the sarcopenia group (71.6 vs 67.6 years).
+
+  - dataset_id: GSE167186
+    accession: GSE167186 (bulk subseries on GPL20301)
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: vastus lateralis muscle (Perez et al. 2022 source article)
+    sex: male
+    metadata_source: https://www.aging-us.com/article/204435/text
+    condition: sarcopenia vs old healthy (plus a young healthy group)
+    experimental_group: "group: Sarcopenia"
+    control_group: "group: Old Healthy"
+    secondary_groups: ["group: Young Healthy"]
+    excluded_groups: ["group: UNCLASSIFIED"]
+    sample_count: 76
+    data_type: bulk RNA-seq (Batch-tag-seq, 3' tag counting); author-supplied counts indexed by gene symbol
+    platform: GPL20301 (Illumina HiSeq 4000)
+    reference: >-
+      GEO series GSE167186, "Single-nuclei profiling of aged skeletal muscle"
+      (Buck Institute for Research on Aging); PubMed ID 36516485.
+    original_paper_dataset: false
+    role: extension
+    experiment: [B]
+    loader: gse167186
+    files:
+      counts: new_cohorts/GSE167186_counts.csv.gz
+      series_matrix: new_cohorts/GSE167186-GPL20301_series_matrix.txt.gz
+    downloads:
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/suppl/GSE167186_counts.csv.gz
+        path: new_cohorts/GSE167186_counts.csv.gz
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/matrix/GSE167186-GPL20301_series_matrix.txt.gz
+        path: new_cohorts/GSE167186-GPL20301_series_matrix.txt.gz
+    notes: >-
+      Bulk samples: 24 Sarcopenia / 29 Old Healthy / 19 Young Healthy /
+      4 UNCLASSIFIED (UNCLASSIFIED excluded from every analysis). The 17
+      single-nucleus samples of the same series (GPL24676) are not used.
+      Library type is 3' tag sequencing (one read per transcript, not
+      full-length), which differs from the full-length RNA-seq of the original
+      cohorts. Mean age is higher in the sarcopenia group (76.9 vs 72.4
+      years). GEO also records grip strength, SPPB, gait and leg-press values.
+
+  # ------------------------------------------------------------------
+  # EXPLORATORY DATASETS (scripts/exploratory/ only; never mixed with A or B)
+  # ------------------------------------------------------------------
+  - dataset_id: GSE14901
+    accession: GSE14901
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Homo sapiens
+    tissue: vastus lateralis muscle
+    condition: leg immobilization (cast) time course, paired design
+    experimental_group: "cast, 2 or 14 days"
+    control_group: baseline (same subject)
+    sample_count: 72
+    data_type: expression microarray
+    platform: GPL570 (Affymetrix Human Genome U133 Plus 2.0)
+    reference: sample sheet distributed with the authors' code (ImmobilizationAnalysis/GSE14901_ID.csv)
+    original_paper_dataset: true
+    role: exploratory
+    experiment: [exploratory]
+    loader: none
+    files:
+      subjects: GSE14901_ID.csv
+    downloads:
+      - url: https://raw.githubusercontent.com/Brubaker-Lab/MouseFLTandHumanSA/main/ImmobilizationAnalysis/GSE14901_ID.csv
+        path: GSE14901_ID.csv
+    notes: >-
+      Used by the paper for an immobilization comparison and here only in
+      scripts/exploratory/positive_control_immobilization.py, which downloads
+      the series matrix and GPL570 annotation itself.
+
+  - dataset_id: GTEx-v8-muscle
+    accession: GTEx Analysis v8 (skeletal muscle)
+    source: GTEx Portal
+    species: Homo sapiens
+    tissue: skeletal muscle (post-mortem)
+    condition: chronological age (decade bins), no sarcopenia diagnosis
+    experimental_group: not applicable (continuous age)
+    control_group: not applicable
+    sample_count: not fixed (depends on covariate completeness; see script output)
+    data_type: bulk RNA-seq gene read counts
+    platform: see GTEx v8 documentation
+    reference: GTEx Consortium, Analysis v8
+    original_paper_dataset: false
+    role: exploratory
+    experiment: [exploratory]
+    loader: none
+    files:
+      counts: gtex/gene_reads_2017-06-05_v8_muscle_skeletal.gct.gz
+    downloads: []
+    notes: Downloaded manually from the GTEx Portal; used by scripts/exploratory/gtex_aging_test.py.
+
+  - dataset_id: OSDR-spaceflight-panel
+    accession: 42 OSDR studies (list in scripts/exploratory/download_osdr_multitissue.py)
+    source: NASA Open Science Data Repository (OSDR)
+    species: Mus musculus (plus human muscle chips OSD-684 and OSD-937)
+    tissue: multiple tissues
+    condition: spaceflight vs ground control
+    experimental_group: Flight
+    control_group: Ground Control
+    sample_count: varies by study
+    data_type: bulk RNA-seq unnormalized counts
+    platform: varies by study
+    reference: NASA OSDR records
+    original_paper_dataset: false
+    role: exploratory
+    experiment: [exploratory]
+    loader: none
+    files:
+      directory: osdr_multitissue/
+    downloads: []
+    notes: Downloaded by scripts/exploratory/download_osdr_multitissue.py.
+
+  - dataset_id: mouse-atrophy-panel
+    accession: GSE237099, GSE305875, GSE312514
+    source: NCBI Gene Expression Omnibus (GEO)
+    species: Mus musculus
+    tissue: gastrocnemius / skeletal muscle
+    condition: hindlimb unloading, neonatal overfeeding in aged mice, denervation time course
+    experimental_group: see data/mouse_disease.py
+    control_group: see data/mouse_disease.py
+    sample_count: varies by study
+    data_type: bulk RNA-seq counts
+    platform: see GEO records
+    reference: GEO records
+    original_paper_dataset: false
+    role: exploratory
+    experiment: [exploratory]
+    loader: none
+    files:
+      directory: mouse_disease/
+    downloads:
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE237nnn/GSE237099/suppl/GSE237099_featureCounts_output.txt.gz
+        path: mouse_disease/GSE237099_featureCounts.txt.gz
+      - url: https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305875/suppl/GSE305875_rawcounts_all_samples.csv.gz
+        path: mouse_disease/GSE305875_rawcounts.csv.gz
+    notes: Used only by the exploratory cross-condition scripts.
+

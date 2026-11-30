@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it."
+title: "What does a spaceflight-derived machine learning model detect in human muscle? Code and results"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle"
+authors:
+  - family-names: "Nunes"
+    given-names: "Ana Alicia"
+  - family-names: "Patacchiola"
+    given-names: "Massimiliano"
+references:
+  - type: article
+    title: "Integrated cross-species translation and biophysical multi-scale modeling links molecular signatures and locomotory phenotypes in spaceflight-induced sarcopenia"
+    authors:
+      - family-names: "Ball"
+        given-names: "Brendan K."
+      - family-names: "Khan"
+        given-names: "Hammad F."
+      - family-names: "Park"
+        given-names: "Jee Hyun"
+      - family-names: "Jayant"
+        given-names: "Krishna"
+      - family-names: "Chan"
+        given-names: "Deva D."
+      - family-names: "Brubaker"
+        given-names: "Douglas K."
+    journal: "npj Microgravity"
+    volume: 12
+    issue: 13
+    year: 2026
+    doi: "10.1038/s41526-025-00557-x"

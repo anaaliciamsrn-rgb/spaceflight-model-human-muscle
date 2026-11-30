@@ -1,0 +1,58 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spaceflight-model-human-muscle"
+version = "1.0.0"
+description = "What does a spaceflight-derived machine learning model detect in human muscle? Replication and extension of Ball et al., npj Microgravity, 2026"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ana Alicia Medina Santos da Rocha Nunes" }]
+
+# Lower bounds only; the exact versions used for the reported results are
+# pinned in requirements.txt.
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "matplotlib>=3.8",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+exploratory = [
+    "gseapy>=1.1",   # pre-ranked GSEA (exploratory pathway analyses)
+    "combat>=0.3",   # ComBat batch correction (exploratory pooling comparison)
+    "openpyxl>=3.1",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.3",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/transcomp_r"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+filterwarnings = [
+    "ignore::UserWarning:sklearn.*",
+    "ignore::FutureWarning:sklearn.*",
+    "ignore::RuntimeWarning:statsmodels.*",
+]
+markers = [
+    "data: requires the downloaded datasets in data/raw/",
+    "slow: takes more than a minute",
+]

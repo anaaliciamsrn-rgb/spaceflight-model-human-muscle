@@ -1,0 +1,62 @@
+# Analysis parameters shared by Experiment A (replication) and
+# Experiment B (extension). Values reproduce the authors' released R code
+# (Brubaker-Lab/MouseFLTandHumanSA, MouseHuman_SpaceExploration.Rmd) unless a
+# comment says otherwise. Changing anything here changes BOTH experiments.
+
+preprocessing:
+  min_count: 10            # a gene is kept if it has >= min_count reads ...
+  min_samples: 2           # ... in at least min_samples samples
+  log_pseudocount: 1       # log2(count + 1)
+  zscore_ddof: 1           # per-gene z-score uses the sample standard deviation
+  # Per-gene z-scoring is computed over ALL samples of a GEO series before any
+  # sample is excluded, matching the order of operations in the authors' code
+  # (partial-criteria controls are dropped after scaling).
+
+mouse_pca:
+  variance_target: 0.80    # keep PCs up to 80 % cumulative explained variance
+  convention: transposed   # prcomp(t(X)) as in the released code (see README)
+
+lasso_selection:
+  n_repeats: 20            # repeated cross-validation rounds
+  n_folds: 5
+  c_grid_log10: [-3, 2, 30]   # numpy.logspace(-3, 2, 30) inverse-regularisation grid
+  seed: 12345
+  # A component is selected if its coefficient is non-zero in at least half of
+  # the repeats (>= 10 of 20), exactly as in the authors' code
+  # (`non_zero_count > 9`). Until 2026-10-12 this repository used "> 10";
+  # the discovery result is identical under both rules.
+  selection_fraction: 0.5
+
+glm:
+  alpha: 0.05
+
+# Components reported as significant by Ball et al. (2026, Fig. 2) and their
+# published p-values. Used only to compare our replication with the paper.
+paper_reported:
+  significant_pcs: [PC3, PC4, PC6]
+  p_values: {PC3: 0.0286, PC4: 0.0371, PC6: 0.0253}
+
+extension:
+  # Pre-specified hypothesis for the new cohorts: the paper's three
+  # significant components, tested jointly in a logistic GLM WITHOUT
+  # re-selection (no information from the new cohorts is used to choose them).
+  fixed_pcs: [PC3, PC4, PC6]
+  # New cohorts: keep only the two compared groups (e.g. sarcopenia vs healthy
+  # aged) BEFORE preprocessing, so pre-sarcopenia / young / unclassified samples
+  # never enter the low-count filter or the z-score (supervisor request,
+  # 2026-10-12). false = z-score over the whole GEO series (previous version).
+  new_cohorts_compared_groups_only: true
+  bootstrap_resamples: 2000
+  bootstrap_seed: 2026
+  nested_cv:
+    n_outer_folds: 5
+    n_repeats: 4
+    lasso_repeats: 10
+    seed: 0
+
+heterogeneity:
+  # Stability selection (H3): repeated-LASSO rule on random subsamples.
+  n_subsamples: 50
+  subsample_fraction: 0.8
+  lasso_repeats: 10
+  seed: 7

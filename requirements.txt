@@ -1,0 +1,18 @@
+# Exact versions used to produce the results in results/ (Python 3.12.10).
+# Install with:  pip install -r requirements.txt && pip install -e . --no-deps
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+scikit-learn==1.9.0
+statsmodels==0.14.6
+patsy==1.0.2
+matplotlib==3.11.1
+PyYAML==6.0.3
+openpyxl==3.1.5
+# Manuscript figures (scripts/make_paper_assets.py)
+seaborn==0.13.2
+# Exploratory analyses only (scripts/exploratory/)
+gseapy==1.3.1
+combat==0.3.3
+# Tests
+pytest==9.1.1
