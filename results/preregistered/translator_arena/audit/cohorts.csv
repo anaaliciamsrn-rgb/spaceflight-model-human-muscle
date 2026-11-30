@@ -1,0 +1,33 @@
+dataset_id,role,category,n_case,n_control,n_genes_after_filter,contrast,sex,muscle,assay,platform
+GSE111016,training,sarcopenia,20,20,24242,sarcopenia vs non-sarcopenic older adults,male,vastus lateralis (GEO),RNA-seq,
+GSE111006,evaluation,sarcopenia,4,28,23972,sarcopenia vs non-sarcopenic older adults,male,vastus lateralis (GEO),RNA-seq,
+GSE111010,evaluation,sarcopenia,9,14,24654,sarcopenia vs non-sarcopenic older adults,male,vastus lateralis (GEO),RNA-seq,
+GSE226151,evaluation,sarcopenia,20,20,14428,sarcopenia vs non-sarcopenic older adults,50% female,"skeletal muscle; vastus lateralis per secondary sources, not in GEO record",RNA-seq,
+GSE167186,evaluation,sarcopenia,24,29,9575,sarcopenia vs non-sarcopenic older adults,male,vastus lateralis (Perez 2022),RNA-seq,
+GSE100281,evaluation,disease_related_weakness,79,16,13783,"stable COPD patients (case) vs healthy age- and gender-matched controls (control), unpaired",not recorded,vastus lateralis,microarray,GPL11532 Affymetrix Human Gene 1.1 ST (transcript cluster)
+GSE113165,evaluation,disuse_bed_rest,28,28,18162,"post 5-day bed rest (case) vs pre bed rest (control), paired, young + old adults",26 M / 30 F,vastus lateralis,RNA-seq,GPL16791 Illumina HiSeq 2500; NCBI GEO uniform pipeline counts (GRCh38.p13)
+GSE117525,evaluation,frailty,61,73,19435,"(pre-)frail older adults vs healthy older adults, baseline (pre-training) biopsies",88 M / 46 F,vastus lateralis,microarray,"GPL20880 (Affymetrix HuGene 1.1 ST, Brainarray ENTREZG v18 custom CDF)"
+GSE136344,evaluation,ageing,12,11,12540,healthy old men vs healthy young men (metabolic-syndrome group excluded),male,vastus lateralis,microarray,GPL5175 Affymetrix Human Exon 1.0 ST (transcript cluster)
+GSE1428,evaluation,ageing,12,10,12366,older (70-80 y) vs young (18-25 y) healthy men,male,vastus lateralis,microarray,GPL96 Affymetrix Human Genome U133A
+GSE144304,evaluation,frailty,24,30,15067,(pre-)frail older adults vs fit older adults,28 M / 26 F,vastus lateralis,RNA-seq,GPL18573 (Illumina NextSeq 500)
+GSE14901,evaluation,disuse_immobilization,24,24,20846,"14 days unilateral leg immobilization (case) vs pre-immobilization baseline (control), paired",24 M / 24 F,vastus lateralis,microarray,GPL570 Affymetrix Human Genome U133 Plus 2.0
+GSE157585,evaluation,exercise_training,24,24,17638,"before 14-week progressive resistance training (case) vs after training (control), placebo arm (plaPRT) only, paired, older adults >= 65 y",not recorded,vastus lateralis,RNA-seq,GPL20301 Illumina HiSeq 4000; author-deposited raw counts (Ensembl gene IDs)
+GSE157712,evaluation,disease_related_weakness,7,7,17392,"non-dialysis CKD (eGFR < 30) patients (case) vs healthy controls (control), unpaired",11 M / 3 F,vastus lateralis,RNA-seq,GPL20301 Illumina HiSeq 4000; NCBI GEO uniform pipeline raw counts (GRCh38.p13)
+GSE159217,evaluation,ageing,18,20,15601,older vs young healthy men,male,vastus lateralis,RNA-seq,see GEO
+GSE164471,evaluation,ageing,22,17,32279,older (age >= 60) vs young (age <= 40) healthy adults; ages 41-59 dropped,24 M / 15 F,vastus lateralis,RNA-seq,GPL16791 Illumina HiSeq 2500
+GSE174106,evaluation,sarcopenia,22,40,16728,"sarcopenic (ALM loss) vs ALM gain + stable high ALM, ~80-year-old adults",33 M / 29 F,vastus lateralis,RNA-seq,GPL24676 (Illumina NovaSeq 6000)
+GSE175495,evaluation,ageing,12,12,17345,"older (60-85 y) vs young (20-35 y) healthy active men, skeletal muscle only",male,vastus lateralis,RNA-seq,GPL20301 Illumina HiSeq 4000
+GSE186045,evaluation,disuse_bed_rest,6,6,16288,"post 35-day head-down-tilt bed rest (case) vs pre bed rest (control), paired, bed-rest-only arm",10 M / 2 F,vastus lateralis,RNA-seq,GPL20301 Illumina HiSeq 4000; NCBI GEO uniform pipeline counts (GRCh38.p13)
+GSE21496,evaluation,disuse_unloading,7,7,20846,"48 h unilateral lower limb suspension (case) vs baseline (control), paired",male,vastus lateralis,microarray,GPL570 Affymetrix Human Genome U133 Plus 2.0
+GSE224900,evaluation,disuse_bed_rest,9,9,16675,"post 5-day bed rest (case) vs pre bed rest (control), fasted pre-clamp biopsies, placebo arm, paired",8 M / 10 F,vastus lateralis,RNA-seq,GPL24676 Illumina NovaSeq 6000; author-deposited gene counts (Ensembl IDs)
+GSE24215,evaluation,disuse_bed_rest,10,10,19529,"basal vastus lateralis after bed rest (case) vs basal before bed rest (control), paired",male,vastus lateralis,microarray,GPL6480 Agilent-014850 Whole Human Genome Microarray 4x44K G4112F
+GSE249921,evaluation,ageing,50,30,19564,"older (65-85 y) vs young (20-35 y) healthy adults, resting pre-exercise biopsies",41 M / 39 F,vastus lateralis,RNA-seq,GPL24676 Illumina NovaSeq 6000
+GSE262824,evaluation,disease_related_weakness,58,20,17894,"severe heart failure patients (case) vs healthy controls (control), unpaired",55 M / 23 F,vastus lateralis,RNA-seq,GPL21697 Illumina NextSeq 550; author-deposited raw counts (Ensembl gene IDs)
+GSE27536,evaluation,disease_related_weakness,15,12,19772,"COPD patients before training (case) vs healthy sedentary subjects before training (control), unpaired",not recorded,vastus lateralis,microarray,GPL570 Affymetrix Human Genome U133 Plus 2.0
+GSE277819,evaluation,exercise_training,27,27,17700,"before 10-week resistance training (case) vs after training, 4-set leg (control); paired, older men and women (~69 y)",not recorded,vastus lateralis,RNA-seq,"GPL24676 Illumina NovaSeq 6000; author-deposited raw counts (STAR/featureCounts, Ensembl IDs)"
+GSE310858,evaluation,disuse_bed_rest,12,12,17072,"vastus lateralis after 20-21 days head-down bed rest (case) vs before bed rest (control), paired",male,vastus lateralis,RNA-seq,GPL21697 (Illumina NextSeq 550); author-deposited gene counts (Ensembl IDs)
+GSE5110,evaluation,disuse_immobilization,5,5,20846,"48 h knee immobilization (case) vs pre-immobilization (control), paired (inferred)",male,vastus lateralis,microarray,GPL570 Affymetrix Human Genome U133 Plus 2.0
+GSE78929,evaluation,disease_related_weakness,10,8,20546,"ICU-acquired weakness survivors at month 6 post-ICU (case) vs healthy controls (control), unpaired",8 M / 10 F,vastus lateralis,microarray,GPL10558 Illumina HumanHT-12 V4.0 expression beadchip
+GSE8479,evaluation,ageing,25,26,16703,baseline healthy older adults vs young adults (post-training samples excluded),25 M / 26 F,vastus lateralis,microarray,GPL2700 Sentrix HumanRef-8 / Human-6 Expression BeadChip (Illumina)
+GSE9103,evaluation,ageing,10,9,18799,older (59-76 y) vs young (18-30 y) healthy sedentary adults,12 M / 7 F,vastus lateralis,microarray,GPL570 Affymetrix Human Genome U133 Plus 2.0
+GSE97084,evaluation,ageing,23,29,19702,older (65-80 y) vs young (18-30 y) sedentary healthy adults at baseline (pre-training),28 M / 24 F,vastus lateralis,RNA-seq,GPL11154 Illumina HiSeq 2000

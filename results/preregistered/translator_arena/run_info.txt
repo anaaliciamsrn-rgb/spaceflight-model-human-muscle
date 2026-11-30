@@ -1,0 +1,6 @@
+run_utc: 2026-10-26T12:15:56+00:00
+plan_sha256: 013968edf2b84407b343697ddc9bfff2bca0e566a7140d314cb2bebe4f08578e
+script_sha256: e151e444984a0bef5e4ab3aae5355fa5ebb48a518f85c857d45d50da02d3dca2
+n_evaluation_cohorts: 31
+n_translators: 47
+n_random: 500
