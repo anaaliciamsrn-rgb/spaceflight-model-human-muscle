@@ -1,0 +1,9 @@
+"Variables","non_zero_count","variable_selection"
+"Intercept",20,TRUE
+"PC1",3,FALSE
+"PC2",16,TRUE
+"PC3",16,TRUE
+"PC4",20,TRUE
+"PC5",8,FALSE
+"PC6",20,TRUE
+"PC7",2,FALSE

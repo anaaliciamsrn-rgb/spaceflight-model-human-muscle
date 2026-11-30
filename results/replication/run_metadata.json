@@ -1,0 +1,77 @@
+{
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.1",
+    "pyyaml": "6.0.3"
+  },
+  "analysis_config": {
+    "preprocessing": {
+      "min_count": 10,
+      "min_samples": 2,
+      "log_pseudocount": 1,
+      "zscore_ddof": 1
+    },
+    "mouse_pca": {
+      "variance_target": 0.8,
+      "convention": "transposed"
+    },
+    "lasso_selection": {
+      "n_repeats": 20,
+      "n_folds": 5,
+      "c_grid_log10": [
+        -3,
+        2,
+        30
+      ],
+      "seed": 12345,
+      "selection_fraction": 0.5
+    },
+    "glm": {
+      "alpha": 0.05
+    },
+    "paper_reported": {
+      "significant_pcs": [
+        "PC3",
+        "PC4",
+        "PC6"
+      ],
+      "p_values": {
+        "PC3": 0.0286,
+        "PC4": 0.0371,
+        "PC6": 0.0253
+      }
+    },
+    "extension": {
+      "fixed_pcs": [
+        "PC3",
+        "PC4",
+        "PC6"
+      ],
+      "new_cohorts_compared_groups_only": true,
+      "bootstrap_resamples": 2000,
+      "bootstrap_seed": 2026,
+      "nested_cv": {
+        "n_outer_folds": 5,
+        "n_repeats": 4,
+        "lasso_repeats": 10,
+        "seed": 0
+      }
+    },
+    "heterogeneity": {
+      "n_subsamples": 50,
+      "subsample_fraction": 0.8,
+      "lasso_repeats": 10,
+      "seed": 7
+    }
+  },
+  "experiment": "A (replication)",
+  "n_pcs_authors_convention": 7,
+  "n_pcs_methods_convention": 7,
+  "genes_mouse_matrix": 13256,
+  "genes_shared_with_published": 12220
+}

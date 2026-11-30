@@ -1,0 +1,4 @@
+genes after authors' 4-way intersection: 12503
+PCs at 80% variance: 7
+GSE111016 samples: 40 (SA=20, C=20)
+md5 of local NCBI count files: GSE111006_raw_counts_GRCh38.p13_NCBI.tsv.gz=da9a109b516fdc65930d32ac0f57f204; GSE111010_raw_counts_GRCh38.p13_NCBI.tsv.gz=1af3a328d4525e151bda0531a4871e94; GSE111016_raw_counts_GRCh38.p13_NCBI.tsv.gz=3def38489494c98ec74e0be24365c2dc

@@ -1,0 +1,4 @@
+GSE226151 analysed: 20 SA / 20 C, 14428 genes after filtering
+GSE167186 analysed: 24 SA / 29 C, 9575 genes after filtering
+R1 genes shared with authors' Q_mouse: GSE226151 11923, GSE167186 8473 (of 12503)
+R2 five-cohort gene intersection: 8421 genes; PCs at 80% variance: 6

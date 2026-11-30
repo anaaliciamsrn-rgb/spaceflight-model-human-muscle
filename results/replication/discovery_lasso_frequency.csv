@@ -1,0 +1,8 @@
+component,nonzero_in_repeats,n_repeats,selected
+PC1,1,20,False
+PC2,12,20,True
+PC3,12,20,True
+PC4,20,20,True
+PC5,9,20,False
+PC6,19,20,True
+PC7,1,20,False

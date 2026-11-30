@@ -1,0 +1,4 @@
+train,test,components,auc,auc_ci_low,auc_ci_high,auc_p_mannwhitney,n_case,n_control
+GSE111016,GSE111006,PC3+PC4+PC6,0.723214,0.464286,0.928571,0.168966,4,28
+GSE111016,GSE111010,PC3+PC4+PC6,0.563492,0.31746,0.785714,0.636602,9,14
+GSE111016,original_validation_pooled,PC3+PC4+PC6,0.600733,0.430357,0.763736,0.280283,13,42

@@ -1,0 +1,4 @@
+dataset_id,role,original_paper_dataset,comparison,n_case,n_control,age_mean_case,age_mean_control,female_fraction,genes_shared_with_q_mouse
+GSE111016,discovery,True,yes vs no,20,20,72.75,70.2,0.0,12484
+GSE111006,validation,True,yes vs no,4,28,74.0,72.178571,0.0,12484
+GSE111010,validation,True,yes vs no,9,14,76.777778,76.428571,0.0,12484
