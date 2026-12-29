@@ -1,0 +1,46 @@
+translator,max_abs_diff_vs_saved
+T0 paper: OSD-103 PC3+PC4+PC6,1.1102230246251565e-16
+T1 OSD-103 all 7 PCs,1.1102230246251565e-16
+T2 spaceflight quadriceps OSD-326,0.0
+T2 spaceflight quadriceps OSD-666,1.1102230246251565e-16
+T2 spaceflight gastrocnemius OSD-101,1.1102230246251565e-16
+T2 spaceflight gastrocnemius OSD-419,5.551115123125783e-17
+T2 spaceflight soleus OSD-104,8.326672684688674e-17
+T2 spaceflight soleus OSD-770,8.326672684688674e-17
+T2 spaceflight tibialis anterior OSD-105,5.551115123125783e-17
+T2 spaceflight tibialis anterior OSD-576,1.1102230246251565e-16
+T2 spaceflight EDL OSD-99,5.551115123125783e-17
+T2 spaceflight EDL OSD-665,1.1102230246251565e-16
+T3 spaceflight adrenal OSD-98,5.551115123125783e-17
+T3 spaceflight eye OSD-100,1.1102230246251565e-16
+T3 spaceflight kidney OSD-102,5.551115123125783e-17
+T3 spaceflight liver OSD-48,5.551115123125783e-17
+T3 spaceflight heart OSD-599,5.551115123125783e-17
+T3 spaceflight dorsal skin OSD-240,5.551115123125783e-17
+T3 spaceflight femoral skin OSD-241,5.551115123125783e-17
+T3 spaceflight thymus OSD-244,5.551115123125783e-17
+T3 spaceflight liver OSD-245,5.551115123125783e-17
+T3 spaceflight lung OSD-248,1.1102230246251565e-16
+T3 spaceflight colon OSD-247,5.551115123125783e-17
+T3 spaceflight dorsal skin OSD-243,5.551115123125783e-17
+T3 spaceflight spleen OSD-246,1.1102230246251565e-16
+T3 spaceflight spleen OSD-420,5.551115123125783e-17
+T3 spaceflight thymus OSD-421,5.551115123125783e-17
+T3 spaceflight liver OSD-463,5.551115123125783e-17
+T3 spaceflight lung OSD-464,5.551115123125783e-17
+T3 spaceflight spleen OSD-506,5.551115123125783e-17
+T3 spaceflight adrenal OSD-512,5.551115123125783e-17
+T3 spaceflight kidney OSD-513,1.1102230246251565e-16
+T3 spaceflight thymus OSD-515,5.551115123125783e-17
+T3 spaceflight cerebellum OSD-525,5.551115123125783e-17
+T3 spaceflight retina OSD-397,5.551115123125783e-17
+T3 spaceflight retina OSD-255,5.551115123125783e-17
+T3 spaceflight brain OSD-352,1.1102230246251565e-16
+T3 spaceflight eye OSD-162,5.551115123125783e-17
+T3 spaceflight kidney OSD-163,5.551115123125783e-17
+T3 spaceflight liver OSD-137,1.1102230246251565e-16
+T3 spaceflight adrenal OSD-161,5.551115123125783e-17
+T4 Earth muscle hindlimb unloading GSE237099,1.1102230246251565e-16
+T4 Earth muscle aged-mouse diet GSE305875,1.1102230246251565e-16
+T4 Earth muscle denervation GSE312514,1.1102230246251565e-16
+T6 human-only: GSE111016 PCs,1.1102230246251565e-16

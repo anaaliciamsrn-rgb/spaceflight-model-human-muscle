@@ -1,0 +1,94 @@
+variant,dataset_id,category,n_case,n_control,auc
+main (all samples),GSE111006,sarcopenia,4,28,0.7232142857142857
+main (all samples),GSE111010,sarcopenia,9,14,0.5634920634920635
+main (all samples),GSE226151,sarcopenia,20,20,0.4625
+main (all samples),GSE167186,sarcopenia,24,29,0.5876436781609196
+main (all samples),GSE100281,disease_related_weakness,79,16,0.875
+main (all samples),GSE113165,disuse_bed_rest,28,28,0.41709183673469385
+main (all samples),GSE117525,frailty,61,73,0.5816303615540085
+main (all samples),GSE136344,ageing,12,11,0.7575757575757576
+main (all samples),GSE1428,ageing,12,10,0.9416666666666667
+main (all samples),GSE144304,frailty,24,30,0.6722222222222223
+main (all samples),GSE14901,disuse_immobilization,24,24,0.7916666666666666
+main (all samples),GSE157585,exercise_training,24,24,0.6909722222222222
+main (all samples),GSE157712,disease_related_weakness,7,7,0.7959183673469388
+main (all samples),GSE159217,ageing,18,20,0.8722222222222222
+main (all samples),GSE164471,ageing,22,17,0.606951871657754
+main (all samples),GSE174106,sarcopenia,22,40,0.4409090909090909
+main (all samples),GSE175495,ageing,12,12,0.5625
+main (all samples),GSE186045,disuse_bed_rest,6,6,0.5555555555555556
+main (all samples),GSE21496,disuse_unloading,7,7,0.6122448979591837
+main (all samples),GSE224900,disuse_bed_rest,9,9,0.7407407407407407
+main (all samples),GSE24215,disuse_bed_rest,10,10,0.6
+main (all samples),GSE249921,ageing,50,30,0.7946666666666666
+main (all samples),GSE262824,disease_related_weakness,58,20,0.6267241379310344
+main (all samples),GSE27536,disease_related_weakness,15,12,0.7388888888888889
+main (all samples),GSE277819,exercise_training,27,27,0.7023319615912208
+main (all samples),GSE310858,disuse_bed_rest,12,12,0.3472222222222222
+main (all samples),GSE5110,disuse_immobilization,5,5,0.36
+main (all samples),GSE78929,disease_related_weakness,10,8,0.9375
+main (all samples),GSE8479,ageing,25,26,0.8907692307692308
+main (all samples),GSE9103,ageing,10,9,0.9333333333333333
+main (all samples),GSE97084,ageing,23,29,0.7376311844077961
+"A: controls, all cohorts",GSE111006,sarcopenia,4,28,0.7142857142857143
+"A: controls, all cohorts",GSE111010,sarcopenia,9,14,0.5634920634920635
+"A: controls, all cohorts",GSE226151,sarcopenia,20,20,0.495
+"A: controls, all cohorts",GSE167186,sarcopenia,24,29,0.5962643678160919
+"A: controls, all cohorts",GSE100281,disease_related_weakness,79,16,0.8884493670886076
+"A: controls, all cohorts",GSE113165,disuse_bed_rest,28,28,0.413265306122449
+"A: controls, all cohorts",GSE117525,frailty,61,73,0.5910622052548844
+"A: controls, all cohorts",GSE136344,ageing,12,11,0.7878787878787878
+"A: controls, all cohorts",GSE1428,ageing,12,10,0.9583333333333334
+"A: controls, all cohorts",GSE144304,frailty,24,30,0.6819444444444445
+"A: controls, all cohorts",GSE14901,disuse_immobilization,24,24,0.8298611111111112
+"A: controls, all cohorts",GSE157585,exercise_training,24,24,0.6875
+"A: controls, all cohorts",GSE157712,disease_related_weakness,7,7,0.9183673469387755
+"A: controls, all cohorts",GSE159217,ageing,18,20,0.8805555555555555
+"A: controls, all cohorts",GSE164471,ageing,22,17,0.6042780748663101
+"A: controls, all cohorts",GSE174106,sarcopenia,22,40,0.43977272727272726
+"A: controls, all cohorts",GSE175495,ageing,12,12,0.6041666666666666
+"A: controls, all cohorts",GSE186045,disuse_bed_rest,6,6,0.6111111111111112
+"A: controls, all cohorts",GSE21496,disuse_unloading,7,7,0.5714285714285714
+"A: controls, all cohorts",GSE224900,disuse_bed_rest,9,9,0.7037037037037037
+"A: controls, all cohorts",GSE24215,disuse_bed_rest,10,10,0.6
+"A: controls, all cohorts",GSE249921,ageing,50,30,0.8173333333333334
+"A: controls, all cohorts",GSE262824,disease_related_weakness,58,20,0.646551724137931
+"A: controls, all cohorts",GSE27536,disease_related_weakness,15,12,0.7333333333333333
+"A: controls, all cohorts",GSE277819,exercise_training,27,27,0.7078189300411523
+"A: controls, all cohorts",GSE310858,disuse_bed_rest,12,12,0.3263888888888889
+"A: controls, all cohorts",GSE5110,disuse_immobilization,5,5,0.4
+"A: controls, all cohorts",GSE78929,disease_related_weakness,10,8,0.95
+"A: controls, all cohorts",GSE8479,ageing,25,26,0.9123076923076923
+"A: controls, all cohorts",GSE9103,ageing,10,9,0.9555555555555556
+"A: controls, all cohorts",GSE97084,ageing,23,29,0.7496251874062968
+"B: controls, evaluation cohorts only",GSE111006,sarcopenia,4,28,0.7232142857142857
+"B: controls, evaluation cohorts only",GSE111010,sarcopenia,9,14,0.5793650793650794
+"B: controls, evaluation cohorts only",GSE226151,sarcopenia,20,20,0.4825
+"B: controls, evaluation cohorts only",GSE167186,sarcopenia,24,29,0.5933908045977011
+"B: controls, evaluation cohorts only",GSE100281,disease_related_weakness,79,16,0.8876582278481012
+"B: controls, evaluation cohorts only",GSE113165,disuse_bed_rest,28,28,0.41964285714285715
+"B: controls, evaluation cohorts only",GSE117525,frailty,61,73,0.5892656635975747
+"B: controls, evaluation cohorts only",GSE136344,ageing,12,11,0.7878787878787878
+"B: controls, evaluation cohorts only",GSE1428,ageing,12,10,0.95
+"B: controls, evaluation cohorts only",GSE144304,frailty,24,30,0.6791666666666667
+"B: controls, evaluation cohorts only",GSE14901,disuse_immobilization,24,24,0.8298611111111112
+"B: controls, evaluation cohorts only",GSE157585,exercise_training,24,24,0.6736111111111112
+"B: controls, evaluation cohorts only",GSE157712,disease_related_weakness,7,7,0.9183673469387755
+"B: controls, evaluation cohorts only",GSE159217,ageing,18,20,0.8888888888888888
+"B: controls, evaluation cohorts only",GSE164471,ageing,22,17,0.6149732620320856
+"B: controls, evaluation cohorts only",GSE174106,sarcopenia,22,40,0.4420454545454545
+"B: controls, evaluation cohorts only",GSE175495,ageing,12,12,0.5972222222222222
+"B: controls, evaluation cohorts only",GSE186045,disuse_bed_rest,6,6,0.6666666666666666
+"B: controls, evaluation cohorts only",GSE21496,disuse_unloading,7,7,0.5714285714285714
+"B: controls, evaluation cohorts only",GSE224900,disuse_bed_rest,9,9,0.7160493827160493
+"B: controls, evaluation cohorts only",GSE24215,disuse_bed_rest,10,10,0.64
+"B: controls, evaluation cohorts only",GSE249921,ageing,50,30,0.8173333333333334
+"B: controls, evaluation cohorts only",GSE262824,disease_related_weakness,58,20,0.6439655172413793
+"B: controls, evaluation cohorts only",GSE27536,disease_related_weakness,15,12,0.7333333333333333
+"B: controls, evaluation cohorts only",GSE277819,exercise_training,27,27,0.710562414266118
+"B: controls, evaluation cohorts only",GSE310858,disuse_bed_rest,12,12,0.3333333333333333
+"B: controls, evaluation cohorts only",GSE5110,disuse_immobilization,5,5,0.4
+"B: controls, evaluation cohorts only",GSE78929,disease_related_weakness,10,8,0.95
+"B: controls, evaluation cohorts only",GSE8479,ageing,25,26,0.9123076923076923
+"B: controls, evaluation cohorts only",GSE9103,ageing,10,9,0.9555555555555556
+"B: controls, evaluation cohorts only",GSE97084,ageing,23,29,0.7526236881559221

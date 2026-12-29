@@ -44,7 +44,8 @@ assert list(l[l.selected].component) == ["PC2", "PC3", "PC4", "PC6"]
 b1 = pd.read_csv(R / "extension/b1_new_cohorts_transfer_auc.csv").set_index("test")
 b3 = pd.read_csv(R / "extension/b3_extended_validation_transfer_auc.csv").iloc[0]
 tr = pd.read_csv(R / "replication/transfer_auc.csv").set_index("test")
-chk("transfer", f"the AUC was {b1.auc['GSE226151']:.2f} and {b1.auc['GSE167186']:.2f}",
+chk("transfer", f"AUC {b1.auc['GSE226151']:.2f} ({b1.auc_ci_low['GSE226151']:.2f}--{b1.auc_ci_high['GSE226151']:.2f})",
+    f"AUC {b1.auc['GSE167186']:.2f} ({b1.auc_ci_low['GSE167186']:.2f}--{b1.auc_ci_high['GSE167186']:.2f})",
     f"{b3.auc:.2f} (95\\% CI: {b3.auc_ci_low:.2f}--{b3.auc_ci_high:.2f})",
     f"value, {tr.auc['GSE111006']:.2f}", f"from {tr.auc_ci_low['GSE111006']:.2f} to {tr.auc_ci_high['GSE111006']:.2f}")
 allc = pd.concat([b1, tr.drop("original_validation_pooled")])
@@ -122,4 +123,20 @@ for w, t in (("men only", "in the men"), ("women only", "in the women")):
     chk("by sex", f"{q.transfer_auc:.2f} {t} (95\\% CI: {q.auc_ci_low:.2f}--{q.auc_ci_high:.2f})")
 for k, q in d.set_index("dataset_id").iterrows():
     assert re.search(rf"\({k}; {q.n_case}/{q.n_control}[,)]", tex), k
+
+# ---- checks added on 4 Dec 2026 (scripts/revision/exp6-exp8)
+RV = R / "revision"
+c6 = pd.read_csv(RV / "exp6_control_standardization/summary.csv").set_index("variant").loc["A: controls, all cohorts"]
+chk("exp6 control-only", f"0.56 (95\% CI: {c6.pooled_lo:.2f}--{c6.pooled_hi:.2f}",
+    f"AUC {c6.pooled_auc:.2f} ({c6.pooled_lo:.2f}--{c6.pooled_hi:.2f}); differences {c6.diff_aging:.2f} and {c6.diff_disease:.2f} ($p={c6.p_aging_holm:.3f}$ and {c6.p_disease_holm:.3f} after Holm")
+c7 = pd.read_csv(RV / "exp7_net_weight_gsea/weight_vs_category_difference.csv").set_index("category").spearman_rho
+chk("exp7 rho", f"$\\rho={c7.disease_related_weakness:.2f}$) and aging ({c7.ageing:.2f}) than with those of sarcopenia ({c7.sarcopenia:.2f}) or bed rest (${c7.disuse_bed_rest:.2f}$)")
+g7 = pd.read_csv(RV / "exp7_net_weight_gsea/gsea_net_weights.csv")
+ox = g7[(g7.library == "Hallmark") & (g7.Term == "Oxidative Phosphorylation")].iloc[0]
+chk("exp7 oxphos", f"(normalized enrichment score ${ox.NES:.2f}$; false discovery rate {ox['FDR q-val']:.3f})")
+c8 = pd.read_csv(RV / "exp8_precision/precision.csv").set_index("test")
+chk("exp8 precision", f"80\% power to detect an AUC of {c8.min_detectable_auc_80pct['Four sarcopenia cohorts together']:.2f}",
+    f"the detectable AUC was {c8.min_detectable_auc_80pct['Two new cohorts together (Zuo, Perez)']:.2f}",
+    f"from {c8.min_detectable_auc_80pct['Perez']:.2f} in Perez to {c8.min_detectable_auc_80pct['Hertfordshire']:.2f} in Hertfordshire")
+
 print("\nPROBLEMS:", bad)

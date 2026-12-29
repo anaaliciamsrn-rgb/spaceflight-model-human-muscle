@@ -1,0 +1,28 @@
+cluster,category,auc,n_cohorts
+AbbVie contact,disease_related_weakness,0.7959183673469388,1
+AbbVie contact,exercise_training,0.6909722222222222,1
+Buck Institute,ageing,0.8907692307692308,1
+Buck Institute,disuse_immobilization,0.7916666666666666,1
+Buck Institute,sarcopenia,0.5876436781609196,1
+GSE100281,disease_related_weakness,0.875,1
+GSE113165,disuse_bed_rest,0.41709183673469385,1
+GSE1428,ageing,0.9416666666666667,1
+GSE164471,ageing,0.606951871657754,1
+GSE175495,ageing,0.5625,1
+GSE186045,disuse_bed_rest,0.5555555555555556,1
+GSE21496,disuse_unloading,0.6122448979591837,1
+GSE224900,disuse_bed_rest,0.7407407407407407,1
+GSE226151,sarcopenia,0.4625,1
+GSE24215,disuse_bed_rest,0.6,1
+GSE262824,disease_related_weakness,0.6267241379310344,1
+GSE27536,disease_related_weakness,0.7388888888888889,1
+GSE277819,exercise_training,0.7023319615912208,1
+GSE310858,disuse_bed_rest,0.3472222222222222,1
+GSE5110,disuse_immobilization,0.36,1
+GSE78929,disease_related_weakness,0.9375,1
+INRA,ageing,0.7575757575757576,1
+INRA,sarcopenia,0.4409090909090909,1
+Mayo Clinic,ageing,0.8218770614692653,3
+Nestle (MEMOSA),sarcopenia,0.6433531746031746,2
+Wageningen,ageing,0.8722222222222222,1
+Wageningen,frailty,0.6269262918881153,2

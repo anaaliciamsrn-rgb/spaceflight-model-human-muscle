@@ -1,0 +1,46 @@
+ok  glm | 0.0286
+ok  glm | 0.0371
+ok  glm | 0.0253
+ok  glm | $p=0.154$ in this study
+ok  table 3 PC3 | \textbf{PC3} & 0.0286 & 0.0286 & 0.0286 & 0.0273
+ok  table 3 PC4 | \textbf{PC4} & 0.0371 & 0.0371 & 0.0371 & 0.0367
+ok  table 3 PC6 | \textbf{PC6} & 0.0253 & 0.0253 & 0.0253 & 0.0218
+ok  nested | the AUC was 0.72
+ok  nested | fell to 0.61
+ok  transfer | the AUC was 0.46 and 0.59
+ok  transfer | 0.55 (95\% CI: 0.45--0.64)
+ok  transfer | value, 0.72
+ok  transfer | from 0.46 to 0.93
+ok  PC3 reversed | $p=0.017$; $p=0.10$
+ok  panel | 1,282 muscle samples
+ok  panel | 0.80 for disease-related weakness and 0.79 for aging, but 0.56 for sarcopenia
+ok  bed rest | median AUC of 0.56, and its cohorts were spread between 0.35 and 0.74
+ok  GSE14901 | $p=0.001$
+ok  GSE14901 | AUC of 0.79
+ok  ageing - sarcopenia | 95\% CI: 0.12--0.41; $p=0.012$
+ok  ageing - sarcopenia | 0.23 for
+ok  disease_related_weakness - sarcopenia | 95\% CI: 0.08--0.44; $p=0.016$
+ok  disease_related_weakness - sarcopenia | 0.23 for
+ok  holm | both p-values were 0.024
+   holm exact 0.0239760239760238 0.0239760239760238
+ok  without GSE174106 | 0.22 for both ($p=0.034$ and $p=0.032$)
+ok  shuffle | 0.653
+ok  shuffle | mean of 0.502; one-sided $p=0.008$; two-sided $p=0.016$
+ok  shuffle | 23\% scored 0.40
+   quarter >=.60: 0.249  min Holm: 0.2317682317682317
+ok  arena | 0.653 (95\% CI: 0.587--0.706) and was 11th of 47
+ok  T0-T6 | $-0.003$ (95\% CI: $-0.067$ to 0.078)
+ok  null | random models (0.596)
+ok  null | 76th percentile (one-sided $p=0.24$)
+ok  earth | 0.675, 0.682, and 0.692
+ok  earth | 0.62 for other spaceflight muscles and 0.58
+ok  top | Flight-EDL, from the extensor digitorum longus (EDL), a leg muscle (0.713)
+ok  T6 | 0.81 for aging, 0.78 for disease-related weakness, and 0.68 for resistance training
+ok  T6 | human-only model scored 0.655
+ok  equation 2 | -0.055 + 1.534\,z_3 + 1.230\,z_4 - 1.299\,z_6
+ok  equation 2 | (1245.7, 484.1, and 651.8)
+ok  genes | 68\% of the model genes
+ok  by sex | 0.36 in the men (95\% CI: 0.14--0.62)
+ok  by sex | 0.55 in the women (95\% CI: 0.28--0.81)
+
+PROBLEMS: 0

@@ -1,0 +1,7 @@
+test,cases,controls,observed_auc,ci_low,ci_high,min_detectable_auc_80pct,simulated_power_at_mda,simulated_power_at_0.65,simulated_power_at_0.72,excludes in-sample AUC in Singapore (0.72),excludes nested cross-validated AUC in Singapore (0.61)
+Four sarcopenia cohorts together,57,91,0.552,0.454,0.643,0.636,0.793,0.87725,0.99725,True,False
+"Two new cohorts together (Zuo, Perez)",44,49,0.54,0.42,0.66,0.666,0.79975,0.71425,0.9685,True,False
+Zuo,20,20,0.4625,0.275,0.64,0.747,0.80125,0.36625,0.69025,True,False
+Perez,24,29,0.588,0.428,0.737,0.718,0.79525,0.462,0.80275,False,False
+Hertfordshire,4,28,0.723,0.464,0.929,0.898,0.85225,0.151,0.28425,False,False
+Jamaica,9,14,0.563,0.317,0.786,0.827,0.81525,0.2005,0.4225,False,False

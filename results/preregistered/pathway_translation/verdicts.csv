@@ -1,0 +1,6 @@
+analysis,primary_programme,pooled_g,p_value,i_squared,strongest_component,component_pooled_g,component_i_squared,prediction_met,pooled_or_per_sd,n_cohorts_negative,p_one_sided,hedges_g,oxphos_lower_in_flight,p_two_sided,pathway_auc_higher,difference
+H-A consistency vs components,oxidative_phosphorylation,-0.5224266416659294,0.15187941159429774,0.7898539297578981,PC2,-0.44487225880655323,0.0,False,,,,,,,,
+H-B adjusted pooled effect,,,0.5195142511015481,,,,,False,0.860968235816763,4.0,,,,,,
+H-C independent frailty cohort,,,,,,,,False,,,0.8414203055334135,0.2372109303370654,,,,
+H-D mouse carries the programme,,,,,,,,,,,,,True,0.11281416765652917,,
+H-E pathway-restricted transfer,,,,,,,,,,,,,,,True,0.01927896664738782

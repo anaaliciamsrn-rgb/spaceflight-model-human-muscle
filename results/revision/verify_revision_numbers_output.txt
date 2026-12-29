@@ -1,0 +1,46 @@
+ok  stratified | the AUC was 0.56 (95\% CI: 0.45--0.66)
+ok  stratified | 0.56 (0.45--0.66); meta-analysis 0.55 (0.41--0.69), $I^2=0\%$
+ok  meta | meta-analysis gave 0.55 (95\% CI: 0.41--0.69)
+ok  meta | $I^2=0\%$; prediction interval for a new cohort, 0.37--0.73
+ok  outside cluster | the AUC was 0.54 (95\% CI: 0.42--0.66)
+ok  energy | 56--62\% of the loading energy
+ok  energy | correlated 0.91 to 0.94
+ok  restricted | gave an AUC of 0.57, against 0.59
+ok  restricted | AUC 0.59 (0.43--0.74) & 0.57 (0.41--0.73)
+ok  age zuo/perez | changed their AUCs by $-0.02$ and $-0.01$
+ok  age by category | Mean change $-0.03$ in sarcopenia, $-0.05$ in frailty, $+0.03$ in disease
+ok  age by category | changed the AUC by $+0.03$ on average
+ok  age by category | lowered it by 0.05
+ok  clusters | grew to 0.30 for aging and 0.27 for disease
+ok  clusters | both corrected p-values were 0.063
+ok  clusters | $p=0.063$ after Holm correction
+ok  bed rest | a median of only 40\% of participants per cohort (from 25\% to 78\%)
+ok  bed rest | in a median of 40\% of people
+ok  cast/training | in 71\% of people
+ok  cast/training | 83\% and 70\% of the people
+ok  participant T0-T6 | ($-0.075$ to 0.058)
+ok  percentile | 76th percentile of random models (42--96) & 76th (41--93)
+ok  LOCO | between the 65th and the 84th percentile
+ok  matched | was 9th of 45 trained references
+ok  matched | human-only model scored 0.649 (difference 0.004; 95\% CI: $-0.075$ to 0.058)
+ok  matched | higher median (0.674) than the other spaceflight muscles (0.584)
+ok  matched | tibialis anterior dataset (0.706)
+ok  matched | the original model was 10th.
+ok  40 of 47 | 40 of the 47 references
+ok  nested zuo/perez | the AUC was 0.82, against 0.54
+ok  duplicates | (maximum 0.75)
+ok  duplicates | RNA sequencing, 15 cohorts; one microarray platform, five cohorts
+ok  collinearity | correlated with PC6 ($r=0.76$) and with PC4 ($r=-0.63$)
+ok  collinearity | lower in sarcopenia ($p=0.55$)
+ok  collinearity | differed on its own ($p=0.042$)
+ok  aggregation | it was 9th with the mean of the 31 AUCs
+ok  aggregation | 4th with their median
+ok  aggregation | 10th with the mean of the category means
+ok  people | 1,282 muscle samples from about 1,130 people
+ok  variance split | cohort explained 21\%, the reference 18\%, and 61\% remained
+ok  PC2 test | (one-sided $p=0.67$)
+ok  pathway test | (pooled effect $-0.52$ standard deviations, $p=0.15$, $I^2=79\%$)
+ok  sarcopenia only | its median AUC was 0.56, against 0.61 for the mouse muscle references from Earth and 0.62 for the human-only model
+ok  human-only pattern | shows the same pattern (0.81 for aging and 0.62 for sarcopenia)
+
+PROBLEMS: 0

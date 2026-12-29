@@ -1,0 +1,2 @@
+programme,coef,std_err,odds_ratio_per_sd,p_one_sided_negative,hedges_g,g_ci_low,g_ci_high,n_case,n_control,prediction_met
+oxidative_phosphorylation,0.29952379299560333,0.29943027620727203,1.349216148388437,0.8414203055334135,0.2372109303370654,-0.3014084603951075,0.7758303210692383,24,30,False

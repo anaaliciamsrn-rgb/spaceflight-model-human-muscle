@@ -1,0 +1,106 @@
+T0 paper: OSD-103 PC3+PC4+PC6: k=3, B=['PC3', 'PC4', 'PC6']
+T1 OSD-103 all 7 PCs: k=7, B=['PC4', 'PC6', 'PC3']
+T2 spaceflight quadriceps OSD-326: k=5, B=['PC3', 'PC5', 'PC4']
+T2 spaceflight quadriceps OSD-666: k=8, B=['PC1', 'PC6', 'PC4']
+T2 spaceflight gastrocnemius OSD-101: k=7, B=['PC7', 'PC2', 'PC6']
+T2 spaceflight gastrocnemius OSD-419: k=9, B=['PC5', 'PC6', 'PC8']
+T2 spaceflight soleus OSD-104: k=7, B=['PC2', 'PC5', 'PC7']
+T2 spaceflight soleus OSD-770: k=8, B=['PC7', 'PC1', 'PC6']
+T2 spaceflight tibialis anterior OSD-105: k=8, B=['PC6', 'PC4', 'PC7']
+T2 spaceflight tibialis anterior OSD-576: k=9, B=['PC1', 'PC8', 'PC9']
+T2 spaceflight EDL OSD-99: k=7, B=['PC2', 'PC6', 'PC4']
+T2 spaceflight EDL OSD-665: k=10, B=['PC4', 'PC6', 'PC8']
+T3 spaceflight adrenal OSD-98: k=6, B=['PC1', 'PC3', 'PC5']
+T3 spaceflight eye OSD-100: k=7, B=['PC7', 'PC3', 'PC5']
+T3 spaceflight kidney OSD-102: k=7, B=['PC3', 'PC6', 'PC5']
+T3 spaceflight liver OSD-48: k=6, B=['PC3', 'PC4', 'PC5']
+T3 spaceflight heart OSD-599: k=4, B=['PC2', 'PC3', 'PC4']
+T3 spaceflight dorsal skin OSD-240: k=6, B=['PC3', 'PC4', 'PC5']
+T3 spaceflight femoral skin OSD-241: k=7, B=['PC4', 'PC2', 'PC3']
+T3 spaceflight thymus OSD-244: k=4, B=['PC3', 'PC4', 'PC1']
+T3 spaceflight liver OSD-245: k=7, B=['PC1', 'PC2', 'PC5']
+T3 spaceflight lung OSD-248: k=5, B=['PC2', 'PC4', 'PC3']
+T3 spaceflight colon OSD-247: k=8, B=['PC4', 'PC2', 'PC1']
+T3 spaceflight dorsal skin OSD-243: k=5, B=['PC3', 'PC1', 'PC4']
+T3 spaceflight spleen OSD-246: k=8, B=['PC6', 'PC8', 'PC7']
+T3 spaceflight spleen OSD-420: k=13, B=['PC13', 'PC8', 'PC6']
+T3 spaceflight thymus OSD-421: k=14, B=['PC12', 'PC11', 'PC8']
+T3 spaceflight liver OSD-463: k=9, B=['PC2', 'PC4', 'PC9']
+T3 spaceflight lung OSD-464: k=7, B=['PC7', 'PC3', 'PC1']
+T3 spaceflight spleen OSD-506: k=8, B=['PC8', 'PC6', 'PC2']
+T3 spaceflight adrenal OSD-512: k=7, B=['PC3', 'PC2', 'PC5']
+T3 spaceflight kidney OSD-513: k=9, B=['PC4', 'PC8', 'PC6']
+T3 spaceflight thymus OSD-515: k=5, B=['PC2', 'PC4', 'PC3']
+T3 spaceflight cerebellum OSD-525: k=8, B=['PC4', 'PC8', 'PC1']
+T3 spaceflight retina OSD-397: k=7, B=['PC6', 'PC4', 'PC2']
+T3 spaceflight retina OSD-255: k=11, B=['PC3', 'PC6', 'PC10']
+T3 spaceflight brain OSD-352: k=4, B=['PC2', 'PC1', 'PC4']
+T3 spaceflight eye OSD-162: k=4, B=['PC3', 'PC4', 'PC1']
+T3 spaceflight kidney OSD-163: k=6, B=['PC5', 'PC6', 'PC2']
+T3 spaceflight liver OSD-137: k=7, B=['PC7', 'PC4', 'PC3']
+T3 spaceflight adrenal OSD-161: k=6, B=['PC6', 'PC4', 'PC3']
+T4 Earth muscle hindlimb unloading GSE237099: k=5, B=['PC2', 'PC3', 'PC1']
+T4 Earth muscle aged-mouse diet GSE305875: k=5, B=['PC4', 'PC3', 'PC2']
+T4 Earth muscle denervation GSE312514: k=5, B=['PC3', 'PC1', 'PC2']
+T6 human-only: GSE111016 PCs: k=7, B=['H5', 'H3', 'H1']
+1.1102230246251565e-16 max reproduction diff
+                                                      0                                         0                                          1
+rule                   original arena (mixed dimension)                      Rule B (LASSO top 3)                           Rule A (first 3)
+n_trained_references                                 45                                        45                                         45
+T0_overall                                        0.653                                     0.653                                      0.653
+T0_rank_among_trained                                11                                         9                                         10
+best_reference               T2 spaceflight EDL OSD-665  T2 spaceflight tibialis anterior OSD-576  T4 Earth muscle aged-mouse diet GSE305875
+best_overall                                      0.713                                     0.706                                      0.743
+T6_3comp_overall                                    NaN                                     0.649                                      0.599
+T0_minus_T6_3comp                                -0.003                                     0.004                                      0.054
+median_T2                                         0.619                                     0.584                                       0.62
+median_T3                                         0.577                                      0.58                                      0.584
+median_T4                                         0.682                                     0.674                                      0.685
+T1_3comp_components                                 NaN                               PC4+PC6+PC3                                PC1+PC2+PC3
+                                              Rule A (first 3)  Rule B (LASSO top 3)  original (3) group  overall_original
+translator                                                                                                                
+T2 spaceflight tibialis anterior OSD-576                 0.677                 0.706           NaN    T2             0.688
+T4 Earth muscle denervation GSE312514                    0.685                 0.685           NaN    T4             0.675
+T2 spaceflight EDL OSD-665                               0.630                 0.683           NaN    T2             0.713
+T3 spaceflight femoral skin OSD-241                      0.695                 0.676           NaN    T3             0.594
+T4 Earth muscle hindlimb unloading GSE237099             0.674                 0.674           NaN    T4             0.682
+T4 Earth muscle aged-mouse diet GSE305875                0.743                 0.660           NaN    T4             0.692
+T3 spaceflight eye OSD-100                               0.650                 0.658           NaN    T3             0.673
+T3 spaceflight heart OSD-599                             0.650                 0.655           NaN    T3             0.602
+T1 OSD-103 all 7 PCs                                     0.627                 0.653           NaN    T1             0.675
+T3 spaceflight brain OSD-352                             0.655                 0.651           NaN    T3             0.640
+T6 human-only: GSE111016 PCs                             0.599                 0.649           NaN    T6             0.655
+T2 spaceflight quadriceps OSD-326                        0.680                 0.646           NaN    T2             0.674
+T3 spaceflight kidney OSD-163                            0.480                 0.643           NaN    T3             0.607
+T3 spaceflight eye OSD-162                               0.538                 0.641           NaN    T3             0.652
+T3 spaceflight spleen OSD-246                            0.542                 0.620           NaN    T3             0.594
+T3 spaceflight liver OSD-245                             0.606                 0.617           NaN    T3             0.564
+T3 spaceflight adrenal OSD-512                           0.604                 0.612           NaN    T3             0.632
+T2 spaceflight soleus OSD-770                            0.545                 0.610           NaN    T2             0.614
+T2 spaceflight quadriceps OSD-666                        0.688                 0.610           NaN    T2             0.625
+T3 spaceflight lung OSD-464                              0.583                 0.609           NaN    T3             0.528
+T3 spaceflight dorsal skin OSD-243                       0.547                 0.600           NaN    T3             0.593
+T3 spaceflight retina OSD-397                            0.553                 0.593           NaN    T3             0.577
+T3 spaceflight retina OSD-255                            0.628                 0.585           NaN    T3             0.531
+T3 spaceflight liver OSD-137                             0.477                 0.584           NaN    T3             0.621
+T3 spaceflight liver OSD-48                              0.561                 0.580           NaN    T3             0.584
+T3 spaceflight kidney OSD-513                            0.611                 0.578           NaN    T3             0.604
+T3 spaceflight cerebellum OSD-525                        0.608                 0.577           NaN    T3             0.524
+T2 spaceflight gastrocnemius OSD-419                     0.575                 0.558           NaN    T2             0.568
+T3 spaceflight thymus OSD-421                            0.601                 0.553           NaN    T3             0.517
+T3 spaceflight liver OSD-463                             0.637                 0.552           NaN    T3             0.596
+T2 spaceflight gastrocnemius OSD-101                     0.706                 0.551           NaN    T2             0.654
+T3 spaceflight lung OSD-248                              0.584                 0.545           NaN    T3             0.584
+T3 spaceflight adrenal OSD-161                           0.509                 0.544           NaN    T3             0.556
+T3 spaceflight dorsal skin OSD-240                       0.480                 0.542           NaN    T3             0.538
+T2 spaceflight tibialis anterior OSD-105                 0.601                 0.540           NaN    T2             0.538
+T3 spaceflight kidney OSD-102                            0.601                 0.535           NaN    T3             0.564
+T3 spaceflight thymus OSD-244                            0.578                 0.526           NaN    T3             0.545
+T3 spaceflight colon OSD-247                             0.460                 0.521           NaN    T3             0.544
+T3 spaceflight spleen OSD-420                            0.594                 0.508           NaN    T3             0.549
+T3 spaceflight thymus OSD-515                            0.593                 0.496           NaN    T3             0.572
+T3 spaceflight spleen OSD-506                            0.507                 0.474           NaN    T3             0.515
+T2 spaceflight soleus OSD-104                            0.485                 0.472           NaN    T2             0.386
+T2 spaceflight EDL OSD-99                                0.610                 0.464           NaN    T2             0.529
+T3 spaceflight adrenal OSD-98                            0.566                 0.428           NaN    T3             0.565
+T0 paper: OSD-103 PC3+PC4+PC6                              NaN                   NaN         0.653    T0             0.653

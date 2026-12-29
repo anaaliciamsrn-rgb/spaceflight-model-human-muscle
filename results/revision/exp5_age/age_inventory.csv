@@ -1,0 +1,32 @@
+dataset_id,category,paired,age_known_pct,age_case_mean,age_control_mean,eligible,reason_not_eligible
+GSE111006,sarcopenia,False,100.0,74.0,72.17857142857143,True,
+GSE111010,sarcopenia,False,100.0,76.77777777777777,76.42857142857143,True,
+GSE226151,sarcopenia,False,100.0,71.55,67.65,True,
+GSE167186,sarcopenia,False,100.0,76.87083333333334,72.37931034482759,True,
+GSE100281,disease_related_weakness,False,0.0,,,False,age known for 0% of samples
+GSE113165,disuse_bed_rest,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE117525,frailty,False,100.0,78.1639344262295,71.71232876712328,True,
+GSE136344,ageing,False,100.0,73.32499999999999,21.763636363636362,False,age defines the outcome
+GSE1428,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples
+GSE144304,frailty,False,100.0,80.63708333333334,79.34666666666666,True,
+GSE14901,disuse_immobilization,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE157585,exercise_training,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE157712,disease_related_weakness,False,100.0,57.42857142857144,60.685714285714276,True,
+GSE159217,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples
+GSE164471,ageing,False,100.0,71.5,30.058823529411764,False,age defines the outcome
+GSE174106,sarcopenia,False,100.0,80.54545454545455,80.65,True,
+GSE175495,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples
+GSE186045,disuse_bed_rest,True,100.0,29.166666666666668,29.333333333333332,False,paired design (age constant within person)
+GSE21496,disuse_unloading,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE224900,disuse_bed_rest,True,100.0,66.55555555555556,66.55555555555556,False,paired design (age constant within person)
+GSE24215,disuse_bed_rest,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE249921,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples
+GSE262824,disease_related_weakness,False,0.0,,,False,age known for 0% of samples
+GSE27536,disease_related_weakness,False,0.0,,,False,age known for 0% of samples
+GSE277819,exercise_training,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE310858,disuse_bed_rest,True,100.0,29.916666666666668,29.916666666666668,False,paired design (age constant within person)
+GSE5110,disuse_immobilization,True,0.0,,,False,paired design (age constant within person); age known for 0% of samples
+GSE78929,disease_related_weakness,False,100.0,48.1,35.25,True,
+GSE8479,ageing,False,100.0,70.52,21.23076923076923,False,age defines the outcome
+GSE9103,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples
+GSE97084,ageing,False,0.0,,,False,age defines the outcome; age known for 0% of samples

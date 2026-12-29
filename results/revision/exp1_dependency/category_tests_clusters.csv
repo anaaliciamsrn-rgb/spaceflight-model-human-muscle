@@ -1,0 +1,5 @@
+analysis,comparison,median_difference,n_other,n_sarcopenia,p_two_sided,p_holm
+cohorts as units (paper),ageing - sarcopenia,0.23117460317460314,9,5,0.011988011988011988,0.023976023976023976
+cohorts as units (paper),disease_related_weakness - sarcopenia,0.23242630385487528,5,5,0.015873015873015872,0.023976023976023976
+study clusters as units,ageing - sarcopenia,0.29680522238880547,7,4,0.04242424242424242,0.06349206349206349
+study clusters as units,disease_related_weakness - sarcopenia,0.2708465282664789,5,4,0.031746031746031744,0.06349206349206349

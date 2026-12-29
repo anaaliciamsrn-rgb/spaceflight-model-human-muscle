@@ -1,0 +1,29 @@
+beta (standardized): {'PC3': np.float64(1.534), 'PC4': np.float64(1.23), 'PC6': np.float64(-1.299)}
+intercept: -0.055
+sigma of training scores (ddof=0, as StandardScaler): {'PC3': np.float64(1245.7), 'PC4': np.float64(484.1), 'PC6': np.float64(651.8)}
+verification: max |logit - (Xw + c)| over 31 evaluation cohorts = 2.33e-14
+Hallmark: 10 terms with FDR < 0.05 (6 higher-risk side, 4 lower-risk side)
+   + Androgen Response: NES +1.97, FDR 0.006
+   + Epithelial Mesenchymal Transition: NES +1.83, FDR 0.007
+   + Adipogenesis: NES +1.82, FDR 0.005
+   + Coagulation: NES +1.69, FDR 0.015
+   + Xenobiotic Metabolism: NES +1.62, FDR 0.023
+   - Oxidative Phosphorylation: NES -2.02, FDR 0.002
+   - Notch Signaling: NES -1.75, FDR 0.005
+   - Interferon Alpha Response: NES -1.65, FDR 0.014
+   - Interferon Gamma Response: NES -1.49, FDR 0.042
+   - IL-2/STAT5 Signaling: NES +1.54, FDR 0.048
+KEGG: 2 terms with FDR < 0.05 (1 higher-risk side, 1 lower-risk side)
+   + Glycerolipid metabolism: NES +2.00, FDR 0.031
+   + Phototransduction: NES -2.09, FDR 0.007
+   - Phototransduction: NES -2.09, FDR 0.007
+   - Glycerolipid metabolism: NES +2.00, FDR 0.031
+Spearman correlation of net weights with mean case-minus-control difference:
+   disease_related_weakness: rho +0.129 (5 cohorts, 10265 genes)
+   ageing: rho +0.096 (9 cohorts, 6654 genes)
+   exercise_training: rho +0.072 (2 cohorts, 11906 genes)
+   frailty: rho +0.060 (2 cohorts, 11370 genes)
+   disuse_immobilization: rho +0.019 (2 cohorts, 11623 genes)
+   disuse_unloading: rho +0.019 (1 cohorts, 11623 genes)
+   sarcopenia: rho +0.017 (5 cohorts, 8304 genes)
+   disuse_bed_rest: rho -0.009 (5 cohorts, 10734 genes)

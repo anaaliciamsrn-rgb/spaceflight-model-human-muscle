@@ -81,14 +81,16 @@ def fig2():
     s = s[s.dataset_id == "GSE111016"]
     p = pd.read_csv(RES / "replication/discovery_glm.csv").set_index("component")["p_value"]
     assert s.label.value_counts().to_dict() == {"SA": 20, "C": 20}
+    # Standardized as in Equation 2 (mean 0, SD 1 in Singapore, SD with ddof=0 as StandardScaler).
+    z = {c: (s[c] - s[c].mean()) / s[c].std(ddof=0) for c in ("PC3", "PC4", "PC6")}
     fig, axes = plt.subplots(1, 3, figsize=(7, 2.55))
     for ax, (x, y), ltr in zip(axes, [("PC3", "PC4"), ("PC3", "PC6"), ("PC4", "PC6")], "abc"):
         ax.axhline(0, color=LIGHT, lw=0.7, zorder=0)
         ax.axvline(0, color=LIGHT, lw=0.7, zorder=0)
         for lab, name, col, mk in [("SA", "Sarcopenia (20 participants)", ORANGE, "o"), ("C", "Control (20 participants)", BLUE, "s")]:
             d = s[s.label == lab]
-            ax.scatter(d[x] / 1000, d[y] / 1000, s=18, color=col, marker=mk, edgecolor="white", linewidth=0.5, label=name)
-        ax.set(xlabel=f"{x} score, in thousands (p = {p[x]:.4f})", ylabel=f"{y} score, in thousands (p = {p[y]:.4f})")
+            ax.scatter(z[x][d.index], z[y][d.index], s=18, color=col, marker=mk, edgecolor="white", linewidth=0.5, label=name)
+        ax.set(xlabel=f"{x} score, standardized (p = {p[x]:.4f})", ylabel=f"{y} score, standardized (p = {p[y]:.4f})")
         letter(ax, ltr)
     h, l = axes[0].get_legend_handles_labels()
     fig.legend(h, l, loc="upper center", ncol=2, frameon=False)
@@ -177,6 +179,7 @@ def fig5():
     a.text(np.percentile(null, 95) + 0.004, top * 0.97, "95th\npercentile", ha="left", va="top", color=GREY)
     a.text(0.345, top * 0.97, f"{len(null)} random models", va="top", color=GREY)
     a.set(ylim=(0, top), ylabel="Number of models")
+    a.tick_params(axis="x", labelbottom=True)  # panel a shows its own x-axis labels (shared with b)
     letter(a, "a")
     rng = np.random.default_rng(3)
     for i, (code, name, col) in enumerate(fams):
@@ -202,4 +205,8 @@ def fig5():
 
 
 if __name__ == "__main__":
-    fig1(); fig2(); fig3(); fig4(); fig5()
+    import sys
+    only = sys.argv[1:]
+    for f in (fig1, fig2, fig3, fig4, fig5):
+        if not only or f.__name__ in only:
+            f()

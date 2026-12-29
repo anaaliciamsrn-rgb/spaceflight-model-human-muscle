@@ -9,7 +9,7 @@ description = "What does a spaceflight-derived machine learning model detect in 
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Ana Alicia Medina Santos da Rocha Nunes" }]
+authors = [{ name = "Ana Alícia Medina" }]
 
 # Lower bounds only; the exact versions used for the reported results are
 # pinned in requirements.txt.

@@ -1,7 +1,7 @@
 # What does a spaceflight-derived machine learning model detect in human muscle?
 
 Code and results of the manuscript *What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?*
-(Nunes and Patacchiola, submitted to the American Journal of Undergraduate Research).
+(Medina and Patacchiola, submitted to the American Journal of Undergraduate Research).
 
 The study re-analyses Ball et al. (2026, *npj Microgravity*, [doi:10.1038/s41526-025-00557-x](https://doi.org/10.1038/s41526-025-00557-x)).
 Ball et al. used TransComp-R to project human muscle onto gene patterns (principal components) of mice flown on the
@@ -21,15 +21,15 @@ International Space Station, and found that three components, PC3, PC4, and PC6,
 
 | Part of the paper | Script | Results | Used in the paper |
 |---|---|---|---|
-| 1. Replication | `scripts/run_replication.py` | `results/replication/` | Table 4, Figure A1, nested cross-validation |
+| 1. Replication | `scripts/run_replication.py` | `results/replication/` | Table 4, Figure A2, nested cross-validation |
 | 1. Authors' R code | `r/reproduce_original.R`, `r/Dockerfile` | `results/r_original/` | Table 4 |
-| 2. Generalization | `scripts/run_extension.py` | `results/extension/` | Figure 2 |
+| 2. Generalization | `scripts/run_extension.py` | `results/extension/` | Figure 1 |
 | 2. Robustness | `scripts/exploratory/robustness_table.py` | `results/robustness/` | Table 2 |
-| 3. Panel of 31 cohorts | `scripts/transfer_panel/prepare_*.py`, then `scripts/run_transfer_panel.py` | `results/transfer_panel/` | Table A1, Figure 3a |
-| 3. Category discovery | `scripts/exploratory/category_discovery.py` | `results/category_discovery/` | Figure 3b, category tests |
-| 3. Component biology | `scripts/exploratory/gsea_pc_interpretation.py`, `gtex_aging_test.py`, then `component_biology.py` | `results/component_biology/` | Table A3 |
-| 4. 47 references | `scripts/preregistered/translator_arena.py` | `results/preregistered/translator_arena/` | Figure 4, Tables A2 and A4 |
-| Figures | `scripts/manuscript/make_figures.py` | `results/figures/manuscript/` | Figures 1–4 and A1 |
+| 3. Panel of 31 cohorts | `scripts/transfer_panel/prepare_*.py`, then `scripts/run_transfer_panel.py` | `results/transfer_panel/` | Table A2, Figure 2a |
+| 3. Category discovery | `scripts/exploratory/category_discovery.py` | `results/category_discovery/` | Figure 2b, category tests |
+| 3. Component biology | `scripts/exploratory/gsea_pc_interpretation.py`, `gtex_aging_test.py`, then `component_biology.py` | `results/component_biology/` | Table A4 |
+| 4. 47 references | `scripts/preregistered/translator_arena.py` | `results/preregistered/translator_arena/` | Figure 3, Tables A3 and A5 |
+| Figures | `scripts/manuscript/make_figures.py` | `results/figures/manuscript/` | Figures 1–3, A1, and A2 |
 | Number check | `scripts/manuscript/verify_numbers.py main.tex` | printed | every number of the text |
 
 `src/transcomp_r/` is the Python package (data loading, preprocessing, TransComp-R projection, statistics).
@@ -71,17 +71,39 @@ The as-run scripts are kept unchanged, so their hashes match. The script used to
 `scripts/preregistered/translator_arena.py`, differs from the as-run version only by added docstrings. Part 3 was
 planned after the category medians were known, so it is reported as exploratory.
 
+## Revision analyses (30 November 2026)
+
+After the original results were known, five exploratory robustness analyses were added. Their plan, with the interpretation rules,
+was hashed before the run: `docs/revision_2026-11/PLAN.md` and `HASHES_before_run.txt`. The analyses were:
+dependence-aware bootstrap, within-cohort AUC and meta-analysis, retained loading energy, three components per
+reference, and age adjustment.
+
+The scripts are in `scripts/revision/` and the outputs in `results/revision/`. Deviations from the plan are in
+`results/revision/DEVIATIONS.md`. `MANIFEST_before_run.txt` and `MANIFEST_after_run.txt` show that no original
+result changed.
+
+```bash
+cd scripts/revision && export PYTHONPATH=../../src
+python check_reproduction.py && python exp1_dependency.py && python exp2_stratified.py
+python exp3_loading.py && python exp4_matched.py && python exp1c_arena_bootstrap.py && python exp5_age.py
+python extra_reporting_checks.py && python make_revised_figure.py
+python verify_revision_numbers.py path/to/main.tex
+```
+
+Earlier pre-registered tests of this project (PC2 in GSE144304; pathway translation) are in
+`docs/earlier_preregistrations/` and `results/preregistered/`.
+
 ## How to cite
 
 If you use this code or these results, please cite the manuscript and this repository:
 
-> Nunes, A. A. M. S. R. & Patacchiola, M. What does a spaceflight-derived machine learning model detect in human
+> Medina, A. A. & Patacchiola, M. What does a spaceflight-derived machine learning model detect in human
 > muscle? *American Journal of Undergraduate Research* (submitted). Code and results:
 > https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle
 
 ```bibtex
-@misc{nunes2026spaceflight,
-  author = {Nunes, Ana Al{\'i}cia Medina Santos da Rocha and Patacchiola, Massimiliano},
+@misc{medina2026spaceflight,
+  author = {Medina, Ana Al{\'i}cia and Patacchiola, Massimiliano},
   title  = {What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle? Code and results},
   year   = {2026},
   note   = {Manuscript submitted to the American Journal of Undergraduate Research},
@@ -112,3 +134,17 @@ GitHub also reads `CITATION.cff` and shows a "Cite this repository" button on th
 ## License
 
 MIT license.
+
+## Checks added on 4 December 2026
+
+Four exploratory checks were added after all main results were known, without a hashed plan
+(scripts in `scripts/revision/`, results in `results/revision/`):
+
+| Script | Question | Result |
+|---|---|---|
+| `exp6_control_standardization.py` | Do the results depend on standardizing genes with all people of a cohort? Retrospective: uses test labels. | Pooled AUC 0.56 (0.46-0.65); category ordering unchanged |
+| `exp7_net_weight_gsea.py` | What does the frozen classifier weight, gene by gene? | Net weights reproduce the model exactly; higher OXPHOS lowers predicted risk (NES -2.02) |
+| `exp8_precision.py` | What could the external test detect? No success threshold was fixed in advance. | 80% power for AUC 0.64 (four cohorts), 0.67 (two new cohorts) |
+| `exp9_zuo_provenance.py` | Were the Zuo counts made from a mouse or a human genome? | Human annotation (HLA genes counted, no mouse-only genes); muscle still unnamed |
+
+`results/revision/demographics_by_group.csv` gives age and sex by group for every cohort.

@@ -1,0 +1,313 @@
+,lasso_frequency,glm_p_in_pool,translator
+PC1,1,,T1 OSD-103 all 7 PCs
+PC2,12,0.15373868701081783,T1 OSD-103 all 7 PCs
+PC3,12,0.028648306940114925,T1 OSD-103 all 7 PCs
+PC4,20,0.037086284130672886,T1 OSD-103 all 7 PCs
+PC5,9,,T1 OSD-103 all 7 PCs
+PC6,19,0.025331363487316832,T1 OSD-103 all 7 PCs
+PC7,1,,T1 OSD-103 all 7 PCs
+PC1,6,,T2 spaceflight quadriceps OSD-326
+PC2,4,,T2 spaceflight quadriceps OSD-326
+PC3,17,0.18918084599087603,T2 spaceflight quadriceps OSD-326
+PC4,9,0.9724366610320502,T2 spaceflight quadriceps OSD-326
+PC5,13,0.6441011284520997,T2 spaceflight quadriceps OSD-326
+PC1,13,0.09056306722816311,T2 spaceflight quadriceps OSD-666
+PC2,6,,T2 spaceflight quadriceps OSD-666
+PC3,10,,T2 spaceflight quadriceps OSD-666
+PC4,11,0.04442981579722894,T2 spaceflight quadriceps OSD-666
+PC5,11,0.055646492409633416,T2 spaceflight quadriceps OSD-666
+PC6,13,0.4258949094070942,T2 spaceflight quadriceps OSD-666
+PC7,5,,T2 spaceflight quadriceps OSD-666
+PC8,11,0.1795138466306122,T2 spaceflight quadriceps OSD-666
+PC1,4,,T2 spaceflight gastrocnemius OSD-101
+PC2,17,0.38479971139598845,T2 spaceflight gastrocnemius OSD-101
+PC3,12,,T2 spaceflight gastrocnemius OSD-101
+PC4,15,,T2 spaceflight gastrocnemius OSD-101
+PC5,12,,T2 spaceflight gastrocnemius OSD-101
+PC6,17,0.3976403378927279,T2 spaceflight gastrocnemius OSD-101
+PC7,17,0.2016565543455987,T2 spaceflight gastrocnemius OSD-101
+PC1,5,,T2 spaceflight gastrocnemius OSD-419
+PC2,6,,T2 spaceflight gastrocnemius OSD-419
+PC3,6,,T2 spaceflight gastrocnemius OSD-419
+PC4,8,,T2 spaceflight gastrocnemius OSD-419
+PC5,20,0.16198150551558943,T2 spaceflight gastrocnemius OSD-419
+PC6,20,0.5810677044688071,T2 spaceflight gastrocnemius OSD-419
+PC7,5,,T2 spaceflight gastrocnemius OSD-419
+PC8,11,0.4014680409220235,T2 spaceflight gastrocnemius OSD-419
+PC9,4,,T2 spaceflight gastrocnemius OSD-419
+PC1,0,0.9352337961271837,T2 spaceflight soleus OSD-104
+PC2,1,0.38102598105723884,T2 spaceflight soleus OSD-104
+PC3,0,0.7184256863154342,T2 spaceflight soleus OSD-104
+PC4,0,0.916382688123358,T2 spaceflight soleus OSD-104
+PC5,0,0.45838564750662125,T2 spaceflight soleus OSD-104
+PC6,0,0.7360863579720304,T2 spaceflight soleus OSD-104
+PC7,0,0.5525360426342518,T2 spaceflight soleus OSD-104
+PC1,10,0.6314315151345982,T2 spaceflight soleus OSD-770
+PC2,1,,T2 spaceflight soleus OSD-770
+PC3,8,,T2 spaceflight soleus OSD-770
+PC4,8,,T2 spaceflight soleus OSD-770
+PC5,3,,T2 spaceflight soleus OSD-770
+PC6,10,0.6431935085273328,T2 spaceflight soleus OSD-770
+PC7,10,0.4756230527862958,T2 spaceflight soleus OSD-770
+PC8,6,,T2 spaceflight soleus OSD-770
+PC1,5,,T2 spaceflight tibialis anterior OSD-105
+PC2,8,,T2 spaceflight tibialis anterior OSD-105
+PC3,14,0.06842919225717929,T2 spaceflight tibialis anterior OSD-105
+PC4,14,0.022941535929726368,T2 spaceflight tibialis anterior OSD-105
+PC5,14,0.08495326420384725,T2 spaceflight tibialis anterior OSD-105
+PC6,15,0.8282658217410619,T2 spaceflight tibialis anterior OSD-105
+PC7,14,0.054503551194509725,T2 spaceflight tibialis anterior OSD-105
+PC8,14,0.5160123000363099,T2 spaceflight tibialis anterior OSD-105
+PC1,16,0.04742305020712718,T2 spaceflight tibialis anterior OSD-576
+PC2,11,,T2 spaceflight tibialis anterior OSD-576
+PC3,8,,T2 spaceflight tibialis anterior OSD-576
+PC4,6,,T2 spaceflight tibialis anterior OSD-576
+PC5,13,,T2 spaceflight tibialis anterior OSD-576
+PC6,7,,T2 spaceflight tibialis anterior OSD-576
+PC7,12,,T2 spaceflight tibialis anterior OSD-576
+PC8,16,0.08088728865471854,T2 spaceflight tibialis anterior OSD-576
+PC9,16,0.19597020816609267,T2 spaceflight tibialis anterior OSD-576
+PC1,1,0.32063068452451826,T2 spaceflight EDL OSD-99
+PC2,1,0.13229132588600348,T2 spaceflight EDL OSD-99
+PC3,1,0.7094133997741865,T2 spaceflight EDL OSD-99
+PC4,1,0.14594805957074392,T2 spaceflight EDL OSD-99
+PC5,1,0.2741683305720227,T2 spaceflight EDL OSD-99
+PC6,1,0.14132878812197935,T2 spaceflight EDL OSD-99
+PC7,1,0.7319858763997971,T2 spaceflight EDL OSD-99
+PC1,16,0.337482148698131,T2 spaceflight EDL OSD-665
+PC2,16,0.25381604821721193,T2 spaceflight EDL OSD-665
+PC3,11,,T2 spaceflight EDL OSD-665
+PC4,16,0.01874016544058635,T2 spaceflight EDL OSD-665
+PC5,16,0.3741475803912654,T2 spaceflight EDL OSD-665
+PC6,16,0.023813796564257736,T2 spaceflight EDL OSD-665
+PC7,11,,T2 spaceflight EDL OSD-665
+PC8,16,0.12776222795010647,T2 spaceflight EDL OSD-665
+PC9,4,,T2 spaceflight EDL OSD-665
+PC10,16,0.7902872630413518,T2 spaceflight EDL OSD-665
+PC1,7,0.05679488116582801,T3 spaceflight adrenal OSD-98
+PC2,2,0.2757351672232722,T3 spaceflight adrenal OSD-98
+PC3,6,0.6092743203320107,T3 spaceflight adrenal OSD-98
+PC4,2,0.6724957657148394,T3 spaceflight adrenal OSD-98
+PC5,2,0.2514788701389048,T3 spaceflight adrenal OSD-98
+PC6,2,0.28862756559965974,T3 spaceflight adrenal OSD-98
+PC1,4,,T3 spaceflight eye OSD-100
+PC2,3,,T3 spaceflight eye OSD-100
+PC3,6,0.20609659973921768,T3 spaceflight eye OSD-100
+PC4,2,,T3 spaceflight eye OSD-100
+PC5,5,0.31550255665190063,T3 spaceflight eye OSD-100
+PC6,0,,T3 spaceflight eye OSD-100
+PC7,8,0.8266507639931973,T3 spaceflight eye OSD-100
+PC1,3,,T3 spaceflight kidney OSD-102
+PC2,2,,T3 spaceflight kidney OSD-102
+PC3,9,0.02984678740639387,T3 spaceflight kidney OSD-102
+PC4,3,,T3 spaceflight kidney OSD-102
+PC5,4,0.06273326648380496,T3 spaceflight kidney OSD-102
+PC6,5,0.12672836961744946,T3 spaceflight kidney OSD-102
+PC7,4,0.08478082192775585,T3 spaceflight kidney OSD-102
+PC1,10,,T3 spaceflight liver OSD-48
+PC2,9,,T3 spaceflight liver OSD-48
+PC3,13,0.03905367647155475,T3 spaceflight liver OSD-48
+PC4,13,0.05778152743547781,T3 spaceflight liver OSD-48
+PC5,13,0.4430051203011176,T3 spaceflight liver OSD-48
+PC6,13,0.729996968464063,T3 spaceflight liver OSD-48
+PC1,3,,T3 spaceflight heart OSD-599
+PC2,14,0.1501403561355938,T3 spaceflight heart OSD-599
+PC3,13,0.27110122481159316,T3 spaceflight heart OSD-599
+PC4,11,0.6165866761347479,T3 spaceflight heart OSD-599
+PC1,4,0.5253943764173153,T3 spaceflight dorsal skin OSD-240
+PC2,4,0.40091563025194465,T3 spaceflight dorsal skin OSD-240
+PC3,9,0.18028626178668283,T3 spaceflight dorsal skin OSD-240
+PC4,4,0.34799517216501774,T3 spaceflight dorsal skin OSD-240
+PC5,4,0.37195883111431194,T3 spaceflight dorsal skin OSD-240
+PC6,4,0.6516965225529956,T3 spaceflight dorsal skin OSD-240
+PC1,3,,T3 spaceflight femoral skin OSD-241
+PC2,8,0.2501131874188589,T3 spaceflight femoral skin OSD-241
+PC3,7,0.24003347581549583,T3 spaceflight femoral skin OSD-241
+PC4,10,0.42924313521838564,T3 spaceflight femoral skin OSD-241
+PC5,4,,T3 spaceflight femoral skin OSD-241
+PC6,4,,T3 spaceflight femoral skin OSD-241
+PC7,4,,T3 spaceflight femoral skin OSD-241
+PC1,0,0.6600493096414777,T3 spaceflight thymus OSD-244
+PC2,0,0.7990342533329892,T3 spaceflight thymus OSD-244
+PC3,13,0.24847524384364617,T3 spaceflight thymus OSD-244
+PC4,0,0.5772112686919684,T3 spaceflight thymus OSD-244
+PC1,1,0.22615660716673902,T3 spaceflight liver OSD-245
+PC2,1,0.23339336609337247,T3 spaceflight liver OSD-245
+PC3,1,0.5381497684737195,T3 spaceflight liver OSD-245
+PC4,1,0.3195278166511386,T3 spaceflight liver OSD-245
+PC5,1,0.29818911512293556,T3 spaceflight liver OSD-245
+PC6,1,0.39347873956525903,T3 spaceflight liver OSD-245
+PC7,1,0.6072853032285502,T3 spaceflight liver OSD-245
+PC1,6,0.3642324344712682,T3 spaceflight lung OSD-248
+PC2,10,0.09872428916953638,T3 spaceflight lung OSD-248
+PC3,6,0.29906430389455874,T3 spaceflight lung OSD-248
+PC4,8,0.30423903644634687,T3 spaceflight lung OSD-248
+PC5,3,,T3 spaceflight lung OSD-248
+PC1,7,0.7673754504793873,T3 spaceflight colon OSD-247
+PC2,11,0.48632504768276397,T3 spaceflight colon OSD-247
+PC3,6,,T3 spaceflight colon OSD-247
+PC4,11,0.09730421972487353,T3 spaceflight colon OSD-247
+PC5,0,,T3 spaceflight colon OSD-247
+PC6,2,,T3 spaceflight colon OSD-247
+PC7,6,,T3 spaceflight colon OSD-247
+PC8,0,,T3 spaceflight colon OSD-247
+PC1,5,0.08689322246560752,T3 spaceflight dorsal skin OSD-243
+PC2,3,,T3 spaceflight dorsal skin OSD-243
+PC3,5,0.06864688490693664,T3 spaceflight dorsal skin OSD-243
+PC4,4,0.3105410485115164,T3 spaceflight dorsal skin OSD-243
+PC5,4,0.45501102321170295,T3 spaceflight dorsal skin OSD-243
+PC1,13,,T3 spaceflight spleen OSD-246
+PC2,3,,T3 spaceflight spleen OSD-246
+PC3,12,,T3 spaceflight spleen OSD-246
+PC4,7,,T3 spaceflight spleen OSD-246
+PC5,18,0.22856108211755366,T3 spaceflight spleen OSD-246
+PC6,18,0.008968650338233491,T3 spaceflight spleen OSD-246
+PC7,18,0.05279174283695372,T3 spaceflight spleen OSD-246
+PC8,18,0.012662033445054543,T3 spaceflight spleen OSD-246
+PC1,9,,T3 spaceflight spleen OSD-420
+PC2,20,0.06465914226979912,T3 spaceflight spleen OSD-420
+PC3,19,,T3 spaceflight spleen OSD-420
+PC4,19,,T3 spaceflight spleen OSD-420
+PC5,9,,T3 spaceflight spleen OSD-420
+PC6,20,0.04966350848828709,T3 spaceflight spleen OSD-420
+PC7,20,0.10314006629980375,T3 spaceflight spleen OSD-420
+PC8,20,0.01465705123863619,T3 spaceflight spleen OSD-420
+PC9,20,0.9476792737307078,T3 spaceflight spleen OSD-420
+PC10,20,0.16313998242148853,T3 spaceflight spleen OSD-420
+PC11,20,0.6407632101001475,T3 spaceflight spleen OSD-420
+PC12,20,0.14526645947434896,T3 spaceflight spleen OSD-420
+PC13,20,0.012775666660803984,T3 spaceflight spleen OSD-420
+PC1,14,,T3 spaceflight thymus OSD-421
+PC2,8,,T3 spaceflight thymus OSD-421
+PC3,14,,T3 spaceflight thymus OSD-421
+PC4,17,,T3 spaceflight thymus OSD-421
+PC5,10,,T3 spaceflight thymus OSD-421
+PC6,6,,T3 spaceflight thymus OSD-421
+PC7,14,,T3 spaceflight thymus OSD-421
+PC8,18,0.11258054569971744,T3 spaceflight thymus OSD-421
+PC9,18,0.19019493326369652,T3 spaceflight thymus OSD-421
+PC10,18,0.19095291238680023,T3 spaceflight thymus OSD-421
+PC11,18,0.10570199916520855,T3 spaceflight thymus OSD-421
+PC12,18,0.038184510663541414,T3 spaceflight thymus OSD-421
+PC13,10,,T3 spaceflight thymus OSD-421
+PC14,11,,T3 spaceflight thymus OSD-421
+PC1,19,0.4488251351213446,T3 spaceflight liver OSD-463
+PC2,19,0.011428746248924693,T3 spaceflight liver OSD-463
+PC3,18,,T3 spaceflight liver OSD-463
+PC4,19,0.10415194582854195,T3 spaceflight liver OSD-463
+PC5,19,0.3376355744007222,T3 spaceflight liver OSD-463
+PC6,8,,T3 spaceflight liver OSD-463
+PC7,19,0.5920808607969896,T3 spaceflight liver OSD-463
+PC8,9,,T3 spaceflight liver OSD-463
+PC9,19,0.16465589905424993,T3 spaceflight liver OSD-463
+PC1,6,0.3982050795341693,T3 spaceflight lung OSD-464
+PC2,5,,T3 spaceflight lung OSD-464
+PC3,8,0.3765836335732813,T3 spaceflight lung OSD-464
+PC4,2,,T3 spaceflight lung OSD-464
+PC5,5,,T3 spaceflight lung OSD-464
+PC6,3,,T3 spaceflight lung OSD-464
+PC7,8,0.30697746914811885,T3 spaceflight lung OSD-464
+PC1,7,,T3 spaceflight spleen OSD-506
+PC2,9,0.3856556347314536,T3 spaceflight spleen OSD-506
+PC3,0,,T3 spaceflight spleen OSD-506
+PC4,0,,T3 spaceflight spleen OSD-506
+PC5,5,,T3 spaceflight spleen OSD-506
+PC6,10,0.46771895091265914,T3 spaceflight spleen OSD-506
+PC7,9,0.41106331973797605,T3 spaceflight spleen OSD-506
+PC8,10,0.4013801511718681,T3 spaceflight spleen OSD-506
+PC1,3,,T3 spaceflight adrenal OSD-512
+PC2,12,0.5813245281920989,T3 spaceflight adrenal OSD-512
+PC3,12,0.17143017096093394,T3 spaceflight adrenal OSD-512
+PC4,0,,T3 spaceflight adrenal OSD-512
+PC5,5,0.909086872622788,T3 spaceflight adrenal OSD-512
+PC6,3,,T3 spaceflight adrenal OSD-512
+PC7,1,,T3 spaceflight adrenal OSD-512
+PC1,4,0.07902401328235344,T3 spaceflight kidney OSD-513
+PC2,4,0.9949933073475914,T3 spaceflight kidney OSD-513
+PC3,4,0.1547085420811237,T3 spaceflight kidney OSD-513
+PC4,10,0.7932950880015942,T3 spaceflight kidney OSD-513
+PC5,4,0.3175553594760254,T3 spaceflight kidney OSD-513
+PC6,4,0.06110087268938312,T3 spaceflight kidney OSD-513
+PC7,4,0.3705098171987099,T3 spaceflight kidney OSD-513
+PC8,4,0.060343279312441385,T3 spaceflight kidney OSD-513
+PC9,4,0.11156114287589652,T3 spaceflight kidney OSD-513
+PC1,0,,T3 spaceflight thymus OSD-515
+PC2,1,0.6289584160699019,T3 spaceflight thymus OSD-515
+PC3,1,0.7260025189021173,T3 spaceflight thymus OSD-515
+PC4,1,0.671059092812345,T3 spaceflight thymus OSD-515
+PC5,0,,T3 spaceflight thymus OSD-515
+PC1,3,0.6462359073532603,T3 spaceflight cerebellum OSD-525
+PC2,2,,T3 spaceflight cerebellum OSD-525
+PC3,3,0.7525775201167137,T3 spaceflight cerebellum OSD-525
+PC4,4,0.19961722420791195,T3 spaceflight cerebellum OSD-525
+PC5,0,,T3 spaceflight cerebellum OSD-525
+PC6,2,,T3 spaceflight cerebellum OSD-525
+PC7,1,,T3 spaceflight cerebellum OSD-525
+PC8,3,0.18374374512846103,T3 spaceflight cerebellum OSD-525
+PC1,2,,T3 spaceflight retina OSD-397
+PC2,13,0.22454154920518865,T3 spaceflight retina OSD-397
+PC3,6,,T3 spaceflight retina OSD-397
+PC4,14,0.04428807631458788,T3 spaceflight retina OSD-397
+PC5,3,,T3 spaceflight retina OSD-397
+PC6,14,0.037226161199549766,T3 spaceflight retina OSD-397
+PC7,2,,T3 spaceflight retina OSD-397
+PC1,11,0.13781215793839496,T3 spaceflight retina OSD-255
+PC2,11,0.02045747926694134,T3 spaceflight retina OSD-255
+PC3,18,0.5558570782904095,T3 spaceflight retina OSD-255
+PC4,11,0.2625169046698873,T3 spaceflight retina OSD-255
+PC5,11,0.15750075809602748,T3 spaceflight retina OSD-255
+PC6,15,0.9425372085422139,T3 spaceflight retina OSD-255
+PC7,10,,T3 spaceflight retina OSD-255
+PC8,11,0.13779909852307803,T3 spaceflight retina OSD-255
+PC9,11,0.5854508865391295,T3 spaceflight retina OSD-255
+PC10,11,0.016334158240901318,T3 spaceflight retina OSD-255
+PC11,11,0.4007598259903129,T3 spaceflight retina OSD-255
+PC1,1,0.7006333976847048,T3 spaceflight brain OSD-352
+PC2,17,0.32008748927423814,T3 spaceflight brain OSD-352
+PC3,0,0.8898301337178967,T3 spaceflight brain OSD-352
+PC4,0,0.8663107984536752,T3 spaceflight brain OSD-352
+PC1,3,0.44224317229409105,T3 spaceflight eye OSD-162
+PC2,1,,T3 spaceflight eye OSD-162
+PC3,15,0.11416119346343426,T3 spaceflight eye OSD-162
+PC4,4,0.4246132145086863,T3 spaceflight eye OSD-162
+PC1,2,0.6543568016568144,T3 spaceflight kidney OSD-163
+PC2,2,0.48554770276293224,T3 spaceflight kidney OSD-163
+PC3,0,,T3 spaceflight kidney OSD-163
+PC4,0,,T3 spaceflight kidney OSD-163
+PC5,2,0.2765490055266857,T3 spaceflight kidney OSD-163
+PC6,2,0.34098985586435915,T3 spaceflight kidney OSD-163
+PC1,1,,T3 spaceflight liver OSD-137
+PC2,1,,T3 spaceflight liver OSD-137
+PC3,3,0.6925385006894043,T3 spaceflight liver OSD-137
+PC4,5,0.516259592878619,T3 spaceflight liver OSD-137
+PC5,2,,T3 spaceflight liver OSD-137
+PC6,1,,T3 spaceflight liver OSD-137
+PC7,5,0.21298384039727847,T3 spaceflight liver OSD-137
+PC1,0,,T3 spaceflight adrenal OSD-161
+PC2,0,,T3 spaceflight adrenal OSD-161
+PC3,2,0.8432719007555831,T3 spaceflight adrenal OSD-161
+PC4,2,0.6548523788484277,T3 spaceflight adrenal OSD-161
+PC5,0,,T3 spaceflight adrenal OSD-161
+PC6,17,0.1546914886842595,T3 spaceflight adrenal OSD-161
+PC1,11,0.42639342414885195,T4 Earth muscle hindlimb unloading GSE237099
+PC2,11,0.11343225453433275,T4 Earth muscle hindlimb unloading GSE237099
+PC3,11,0.2148615721273296,T4 Earth muscle hindlimb unloading GSE237099
+PC4,7,,T4 Earth muscle hindlimb unloading GSE237099
+PC5,6,,T4 Earth muscle hindlimb unloading GSE237099
+PC1,10,,T4 Earth muscle aged-mouse diet GSE305875
+PC2,18,0.20314556409216478,T4 Earth muscle aged-mouse diet GSE305875
+PC3,18,0.16526840824486477,T4 Earth muscle aged-mouse diet GSE305875
+PC4,18,0.04720923558251658,T4 Earth muscle aged-mouse diet GSE305875
+PC5,17,,T4 Earth muscle aged-mouse diet GSE305875
+PC1,13,0.21474970763535073,T4 Earth muscle denervation GSE312514
+PC2,13,0.2701132336935749,T4 Earth muscle denervation GSE312514
+PC3,13,0.08371012034796002,T4 Earth muscle denervation GSE312514
+PC4,10,,T4 Earth muscle denervation GSE312514
+PC5,5,,T4 Earth muscle denervation GSE312514
+H1,10,0.4255147949295187,T6 human-only: GSE111016 PCs
+H2,7,,T6 human-only: GSE111016 PCs
+H3,10,0.3605865488868615,T6 human-only: GSE111016 PCs
+H4,3,,T6 human-only: GSE111016 PCs
+H5,20,0.01781357373005343,T6 human-only: GSE111016 PCs
+H6,0,,T6 human-only: GSE111016 PCs
+H7,0,,T6 human-only: GSE111016 PCs

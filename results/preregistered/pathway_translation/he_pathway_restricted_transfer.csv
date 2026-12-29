@@ -1,0 +1,3 @@
+space,n_components,genes,transfer_auc,auc_ci_low,auc_ci_high,nested_auc_discovery,naive_auc_discovery
+published full-gene Q_mouse,7,12484,0.5889724310776941,0.4910352805089648,0.6809379217273953,0.60625,0.7174999999999999
+pathway-restricted Q_mouse,6,694,0.608251397725082,0.5104973973395026,0.702925583188741,0.6,0.7775000000000001

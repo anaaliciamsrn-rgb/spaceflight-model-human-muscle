@@ -1,0 +1,6 @@
+written_utc: 2026-11-30T16:27:55Z
+repo_commit: d3a2e62019727c382964e5ba3c0c76218b1ae800
+cc8d97bb0c8c9f2e66cb0b378d25d466811b68eb388aabf3780b7d5d6e65e258 *PLAN.md
+de6fc9d5da87adcab7e08ef8e1aa05afc80cb9c778b8e41754e28e4d53fb0f10 *MANIFEST_before_run.txt
+187225a650a61ced4273970d7c2c9628f976a0d3999cf978acbe78218cf22cef *../../configs/analysis.yaml
+2d88fe3a87c6369307d4843579b9ec7494f63859b224686d28f95e002a448ab6 *../../configs/datasets.yaml

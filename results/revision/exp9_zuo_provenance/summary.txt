@@ -1,0 +1,16 @@
+matrix: 19,350 genes x 60 samples; integer counts: True
+  HLA-A: total count 87,030
+  HLA-B: total count 157,083
+  HLA-C: total count 104,998
+  HLA-DRA: total count 84,892
+  HLA-DRB5: total count 12,343
+  APOL1: total count 10,842
+  APOL2: total count 20,398
+  CCL3L1: total count 514
+  AMY1B: total count 207
+  NPIPB3: total count 2,199
+  ZNF717: total count 2,144
+  FAM90A1: total count 245
+  CYP2D6: total count 709
+mouse-specific symbols: Gm<number> 0, H2-* 0; human mitochondrial MT-* genes 13
+conclusion: the counts were produced with a human gene annotation; the mm10 note in the GEO records is inconsistent with the file. The muscle is not named in GEO or SRA.

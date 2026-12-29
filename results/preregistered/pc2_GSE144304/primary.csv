@@ -1,0 +1,2 @@
+test,coef_pc2,std_err,odds_ratio_per_sd,p_one_sided_negative,success_preregistered,hedges_g_frail_minus_fit,g_ci_low,g_ci_high,mannwhitney_p_two_sided,n_frail,n_fit,genes_shared
+logistic frail ~ PC2(std) + age + sex,0.13403799059816282,0.3018224474383314,1.143436258646932,0.6715132299735664,False,0.10370562838270157,-0.4334088396338036,0.6408200963992068,0.6952985667826368,24,30,11515
