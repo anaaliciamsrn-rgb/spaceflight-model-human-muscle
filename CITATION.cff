@@ -10,6 +10,19 @@ authors:
     given-names: "Ana Alícia"
   - family-names: "Patacchiola"
     given-names: "Massimiliano"
+preferred-citation:
+  type: article
+  title: "What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?"
+  authors:
+    - family-names: "Medina"
+      given-names: "Ana Alícia"
+    - family-names: "Patacchiola"
+      given-names: "Massimiliano"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.12.29.777373"
+  url: "https://doi.org/10.64898/2026.12.29.777373"
+  notes: "Preprint"
 references:
   - type: article
     title: "Integrated cross-species translation and biophysical multi-scale modeling links molecular signatures and locomotory phenotypes in spaceflight-induced sarcopenia"

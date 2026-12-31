@@ -1,7 +1,8 @@
 # What does a spaceflight-derived machine learning model detect in human muscle?
 
 Code and results of the manuscript *What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?*
-(Medina and Patacchiola, submitted to the American Journal of Undergraduate Research).
+(Medina and Patacchiola). Preprint on bioRxiv: [doi:10.64898/2026.12.29.777373](https://doi.org/10.64898/2026.12.29.777373).
+Also submitted to the American Journal of Undergraduate Research; not yet peer reviewed.
 
 The study re-analyses Ball et al. (2026, *npj Microgravity*, [doi:10.1038/s41526-025-00557-x](https://doi.org/10.1038/s41526-025-00557-x)).
 Ball et al. used TransComp-R to project human muscle onto gene patterns (principal components) of mice flown on the
@@ -95,19 +96,20 @@ Earlier pre-registered tests of this project (PC2 in GSE144304; pathway translat
 
 ## How to cite
 
-If you use this code or these results, please cite the manuscript and this repository:
+If you use this code or these results, please cite the preprint and this repository:
 
 > Medina, A. A. & Patacchiola, M. What does a spaceflight-derived machine learning model detect in human
-> muscle? *American Journal of Undergraduate Research* (submitted). Code and results:
+> muscle? *bioRxiv* 2026.12.29.777373 (2026). https://doi.org/10.64898/2026.12.29.777373. Code and results:
 > https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle
 
 ```bibtex
-@misc{medina2026spaceflight,
-  author = {Medina, Ana Al{\'i}cia and Patacchiola, Massimiliano},
-  title  = {What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle? Code and results},
-  year   = {2026},
-  note   = {Manuscript submitted to the American Journal of Undergraduate Research},
-  url    = {https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle}
+@article{medina2026spaceflight,
+  author  = {Medina, Ana Al{\'i}cia and Patacchiola, Massimiliano},
+  title   = {What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?},
+  journal = {bioRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.12.29.777373},
+  note    = {Preprint. Code: https://github.com/anaaliciamsrn-rgb/spaceflight-model-human-muscle}
 }
 ```
 
