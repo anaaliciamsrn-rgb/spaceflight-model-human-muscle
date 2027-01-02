@@ -2,7 +2,7 @@
 
 Code and results of the manuscript *What Does a Spaceflight-Derived Machine Learning Model Detect in Human Muscle?*
 (Medina and Patacchiola). Preprint on bioRxiv: [doi:10.64898/2026.12.29.777373](https://doi.org/10.64898/2026.12.29.777373).
-Also submitted to the American Journal of Undergraduate Research; not yet peer reviewed.
+Not yet peer reviewed.
 
 The study re-analyses Ball et al. (2026, *npj Microgravity*, [doi:10.1038/s41526-025-00557-x](https://doi.org/10.1038/s41526-025-00557-x)).
 Ball et al. used TransComp-R to project human muscle onto gene patterns (principal components) of mice flown on the
